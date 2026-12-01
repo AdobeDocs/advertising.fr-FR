@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9d4ed06ec7196fc10be86a3e8c5c94701c90d170
+source-git-commit: 614514eee66295625b946002378ac8e4a7c284f0
 workflow-type: tm+mt
-source-wordcount: '471'
+source-wordcount: '473'
 ht-degree: 3%
 ---
 # Partenaires SSP
@@ -33,33 +33,33 @@ Une plateforme côté offre (SSP) est une plateforme technologique publicitaire 
 
 >[!TIP]
 >
->Le tableau suivant est large. Pour agrandir votre zone d’affichage, vous pouvez temporairement masquer la table des matières et le volet de droite en cliquant sur ![Masquer le volet de gauche](/help/dsp/assets/hide-left-pane.png "Masquer le volet de gauche") dans la partie supérieure du volet de gauche et ![Masquer le volet de droite](/help/dsp/assets/hide-right-pane.png "Masquer le volet de droite") dans la partie supérieure du volet de droite. Vous pouvez également utiliser la barre de défilement située en bas du tableau pour afficher l’intégralité du contenu.
+>Le tableau suivant est large. Pour agrandir votre zone d’affichage, vous pouvez temporairement masquer la table des matières et le volet de droite en cliquant sur ![Masquer le volet de gauche](/help/dsp/assets/hide-left-pane.png "Masquer le volet de gauche") en haut du volet de gauche et ![Masquer le volet de droite](/help/dsp/assets/hide-right-pane.png "Masquer le volet de droite") en haut du volet de droite. Vous pouvez également utiliser la barre de défilement située en bas du tableau pour afficher l’intégralité du contenu.
 
 | SSP | Société | Identifiant du siège | Soutien Programmatique Garanti | Région | Devise prise en charge | Inventaire pris en charge |
 | --- | --- | --- | --- | --- | --- | --- |
 | [!DNL AdsWizz] | [!DNL Sirius XM (Pandora)] | Adobe Advertising | Prise en charge de PG | Global | USD, EUR, GBP | Poste de travail audio et mobile |
-| [!DNL Cadent] | [!DNL Cadent] (anciennement [!DNL EMX Digital]) | Adobe Advertising | — | US/CA | USD | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
-| [!DNL DailyMotion] |  | [!DNL TubeMogul] ou Adobe Advertising | — | États-Unis + EMEA | USD, EUR | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
-| [!DNL Equativ/Sharethrough] | [!DNL Equativ] | [!DNL TubeMogul] ou Adobe Advertising | — | Global | USD | Écran de bureau et mobile<br><br>écran natif<br><br>vidéo de bureau, mobile et CTV |
+| [!DNL Cadent] | [!DNL Cadent] (anciennement [!DNL EMX Digital]) | Adobe Advertising | — | US/CA | USD | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
+| [!DNL DailyMotion] |  | [!DNL TubeMogul] ou Adobe Advertising | — | États-Unis + EMEA | USD, EUR | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
+| [!DNL Equativ/Sharethrough] | [!DNL Equativ] | [!DNL TubeMogul] ou Adobe Advertising | — | Global | USD | Affichage sur poste de travail et mobile<br><br>Affichage natif<br><br>Affichage sur poste de travail, mobile et CTV |
 | [!DNL FreeWheel] | [!DNL Comcast] | [!DNL TubeMogul] ou Adobe Advertising | Prise en charge de PG | Global | USD, EUR, AUD, GBP | Ordinateur de bureau, mobile et CTV vidéo |
-| [!DNL Google Authorized Buyers] (anciennement [!DNL Google AdX]) | [!DNL Google] | Adobe NA - 44912714<br>Adobe APAC et UE - 89185975 | Prise en charge de PG | Global | USD, BRL | Poste de travail audio et mobile<br><br>Affichage poste de travail et mobile<br><br>Vidéo, poste de travail, mobile et CTV |
-| [!DNL GumGum] |  | Adobe Advertising | — | Global | USD | Affichage sur poste de travail et mobile<br><br>vidéo sur poste de travail et mobile |
-| [!DNL Index] | [!DNL Index] | [!DNL Adobe Display]<br>[!DNL Adobe Video] | — | Global | USD | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
-| [!DNL Magnite DV+] | [!DNL Magnite] (anciennement [!DNL Rubicon]) | [!DNL TubeMogul] ou Adobe Advertising | Prise en charge de PG | Global | USD | Poste de travail audio et mobile<br><br>Affichage poste de travail et mobile<br><br>Vidéo, poste de travail, mobile et CTV |
+| [!DNL Google Authorized Buyers] (anciennement [!DNL Google AdX]) | [!DNL Google] | Adobe NA - 44912714<br>Adobe APAC et UE - 89185975 | Prise en charge de PG | Global | USD, BRL | Poste de travail audio et mobile<br><br>Poste de travail écran et mobile<br><br>Poste de travail vidéo, mobile et CTV |
+| [!DNL GumGum] |  | Adobe Advertising | — | Global | USD | Affichage sur poste de travail et mobile<br><br>Vidéo sur poste de travail et mobile |
+| [!DNL Index] | [!DNL Index] | Adobe Advertising | — | Global | USD | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
+| [!DNL Magnite DV+] | [!DNL Magnite] (anciennement [!DNL Rubicon]) | [!DNL TubeMogul] ou Adobe Advertising | Prise en charge de PG | Global | USD | Poste de travail audio et mobile<br><br>Poste de travail écran et mobile<br><br>Poste de travail vidéo, mobile et CTV |
 | [!DNL Magnite SpringServe (formerly Magnite Streaming)] | [!DNL Magnite] (anciennement [!DNL Telaria] et [!DNL Tremor]) | [!DNL TubeMogul] ou Adobe Advertising | Prise en charge de PG | Global | AUD, USD | Ordinateur de bureau, mobile et CTV vidéo |
-| [!DNL Microsoft Monetize] | [!DNL Microsoft] (anciennement [!DNL Xandr], [!DNL AppNexus]) | Identifiant du siège vidéo : 9094<br>Affichage Identifiant du siège : 3939 | — | Global | USD | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
-| [!DNL Nexxen] | [!DNL Nexxen] (anciennement [!DNL Unruly]) | Adobe Advertising | — | États-Unis + EMEA | USD | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
-| [!DNL OpenX] | [!DNL OpenX] | [!DNL TubeMogul] ou Adobe Advertising | Prise en charge de PG | Global | USD | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
-| [!DNL PubMatic] | [!DNL Pubmatic] | [!DNL TubeMogul] ou Adobe Advertising | — | Global | USD | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
-| [!DNL SmartClip] |  | Adobe Advertising | — | EMEA | Toutes les devises | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
+| [!DNL Microsoft Monetize] | [!DNL Microsoft] (anciennement [!DNL Xandr], [!DNL AppNexus]) | Identifiant du poste vidéo : 9094<br>Identifiant du poste d’affichage : 3939 | — | Global | USD | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
+| [!DNL Nexxen] | [!DNL Nexxen] (anciennement [!DNL Unruly]) | Adobe Advertising | — | États-Unis + EMEA | USD | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
+| [!DNL OpenX] | [!DNL OpenX] | [!DNL TubeMogul] ou Adobe Advertising | Prise en charge de PG | Global | USD | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
+| [!DNL PubMatic] | [!DNL Pubmatic] | [!DNL TubeMogul] ou Adobe Advertising | — | Global | USD | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
+| [!DNL SmartClip] |  | Adobe Advertising | — | EMEA | Toutes les devises | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
 | [!DNL Taboola] |  | Adobe Advertising | — | US/CA | USD | Ordinateur de bureau et mobile vidéo |
-| [!DNL Teads] |  | [!DNL TubeMogul] ou Adobe Advertising | — | Vidéo en aval = Affichage global <br> = NA + EMEA | USD | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
+| [!DNL Teads] |  | [!DNL TubeMogul] ou Adobe Advertising | — | Vidéo en aval = Global<br>Affichage = NA + EMEA | USD | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
 | [!DNL TripleLift] |  | [!DNL TubeMogul] ou Adobe Advertising | — | Global | USD | Affichage natif |
-| [!DNL TripleLift Display & Outstream] |  | [!DNL TubeMogul] ou Adobe Advertising | — | Global | USD | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
+| [!DNL TripleLift Display & Outstream] |  | [!DNL TubeMogul] ou Adobe Advertising | — | Global | USD | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
 | [!DNL Triton] |  | Adobe Advertising | Prise en charge de PG | Global | USD | Poste de travail audio et mobile |
-| [!DNL Yahoo] |  | [!DNL TubeMogul] ou Adobe Advertising | — | Global | USD | Affichage sur poste de travail et mobile<br><br>poste de travail vidéo, mobile et CTV |
+| [!DNL Yahoo] |  | [!DNL TubeMogul] ou Adobe Advertising | — | Global | USD | Affichage sur poste de travail et sur mobile<br><br>Bureau vidéo, mobile et CTV |
 
 >[!MORELIKETHIS]
 >
->* [Présentation des fonctionnalités d’inventaire dans Advertising DSP](inventory-overview.md)
+>* [Aperçu des fonctionnalités d&#39;inventaire dans Advertising DSP](inventory-overview.md)
 
