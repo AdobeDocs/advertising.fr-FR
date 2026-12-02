@@ -163,7 +163,7 @@ ht-degree: 3%
   + [Utilisation de  [!DNL Roku Inventory]](/help/dsp/inventory/roku-inventory.md)
   + [Partenaires SSP](/help/dsp/inventory/ssp-partners.md)
   + [!DNL On Demand] inventaire {#on-demand}
-    + [À propos de l&#39;inventaire Premium  [!DNL On Demand] ](/help/dsp/inventory/on-demand-inventory-about.md)
+    + [À propos de l&#39;inventaire Premium  [!DNL On Demand] &#x200B;](/help/dsp/inventory/on-demand-inventory-about.md)
     + [!DNL On Demand] éditeurs d’inventaire premium disponibles {#publishers}
       + [[!DNL On Demand] éditeurs d’inventaire premium en Asie-Pacifique](/help/dsp/inventory/on-demand-inventory-publishers-apac.md)
       + [[!DNL On Demand] éditeurs d&#39;inventaire premium en Australie et en Nouvelle-Zélande](/help/dsp/inventory/on-demand-inventory-publishers-anz.md)
@@ -171,7 +171,7 @@ ht-degree: 3%
       + [[!DNL On Demand] éditeurs d&#39;inventaire premium en Amérique du Nord](/help/dsp/inventory/on-demand-inventory-publishers-na.md)
     + [Abonnez-vous et demandez l’accès à  [!DNL On Demand]  offres d’inventaire premium](/help/dsp/inventory/on-demand-inventory-subscribe.md)
     + [Demander à nouveau  [!DNL On Demand]  offres d&#39;inventaire premium](/help/dsp/inventory/on-demand-inventory-rerequest.md)
-    + [Affichez le statut de vos demandes d&#39;offres et de vos abonnements  [!DNL On Demand] ](/help/dsp/inventory/on-demand-inventory-view-status.md)
+    + [Affichez le statut de vos demandes d&#39;offres et de vos abonnements  [!DNL On Demand] &#x200B;](/help/dsp/inventory/on-demand-inventory-view-status.md)
   + Inventaire privé {#private-inventory}
     + [À propos de l&#39;inventaire privé](/help/dsp/inventory/private-inventory-about.md)
     + ID d’offres {#deal-ids}
