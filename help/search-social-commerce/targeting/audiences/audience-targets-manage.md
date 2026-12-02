@@ -1,5 +1,5 @@
 ---
-title: Gestion des cibles d’audience pour les campagnes et les groupes publicitaires
+title: Gérer les cibles d’audience pour [!DNL Google Ads] et [!DNL Microsoft Advertising]
 description: Découvrez comment gérer les cibles d’audience et leurs ajustements d’enchères pour Google Ads et Microsoft Advertising.
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '580'
 ht-degree: 0%
 ---
-# Gestion des cibles d’audience pour les campagnes et les groupes publicitaires
+# Gérer les cibles d’audience pour [!DNL Google Ads] et [!DNL Microsoft Advertising]
 
 Comptes *[!DNL Google Ads]et [!DNL Microsoft Advertising] uniquement*
+
+>[!NOTE]
+>
+>Les procédures de cette page ne s&#39;appliquent pas à [!DNL ChatGPT Ads]. Pour cibler des audiences personnalisées dans une campagne [!DNL ChatGPT Ads], sélectionnez-les dans le paramètre « [!UICONTROL Include audience] » des [paramètres de la campagne](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), plutôt que dans la vue [!UICONTROL Targets].
 
 [!DNL Google Ads] campagnes et groupes publicitaires, et [!DNL Microsoft Advertising] groupes publicitaires, peuvent cibler des [audiences](audience-manage.md) spécifiques à partir du même réseau publicitaire. Le réseau publicitaire détermine la taille que doit avoir une audience pour pouvoir être ciblée.
 
@@ -99,9 +103,9 @@ Vous pouvez modifier une ou plusieurs cibles d’audience à la fois. Vos modifi
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Targeting]>[!UICONTROL Audiences]**, puis sur l’onglet **[!UICONTROL Targets]**.
 
-1. Cochez la case en regard de chaque cible à modifier.
+1. Select la case à cocher en regard de chaque cible à modifier.
 
-   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Sélectionner plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
+   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Select plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL Edit]**.
 
@@ -139,7 +143,7 @@ Vous pouvez suspendre une cible d’audience active afin de désactiver les ench
 
 Copiez les informations visibles dans les lignes sélectionnées, en fonction des filtres appliqués et des colonnes visibles dans la vue. Les informations sont enregistrées en tant que valeurs séparées par des tabulations (TSV).
 
-1. Cochez la case en regard de chaque ligne dont vous souhaitez copier les données.
+1. Select la case à cocher en regard de chaque ligne dont vous souhaitez copier les données.
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL Copy]**.
 
@@ -157,9 +161,9 @@ Pour [!UICONTROL Increase] et [!UICONTROL Decrease], saisissez une valeur non n�
 
 Pour une valeur définie, 0 % n’ajuste pas l’enchère. Les autres valeurs prises en charge sont comprises entre -90 % et 900 %. Par exemple, si l’enchère au niveau du mot-clé est de 1 USD et que l’ajustement de l’enchère de l’audience est de 50 %, l’enchère pour cette audience passe à 1,50 USD.
 
-**[!UICONTROL Status]:** sélectionnez **[!UICONTROL Active]** pour activer les enchères ou **[!UICONTROL Paused]** pour désactiver les enchères pour la cible.
+**[!UICONTROL Status]:** Select **[!UICONTROL Active]** pour activer les enchères ou **[!UICONTROL Paused]** pour désactiver les enchères pour la cible.
 
 >[!MORELIKETHIS]
 >
 >* [Gérer les audiences](audience-manage.md)
->* [Gérer les exclusions d’audience pour les campagnes et les groupes publicitaires](audience-exclusions.md)
+>* [Gérer les exclusions d’audience pour [!DNL Google Ads] et [!DNL Microsoft Advertising]](audience-exclusions.md)

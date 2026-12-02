@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # (Nouvelle interface utilisateur) Générer et implémenter une balise de suivi des conversions Adobe Advertising
@@ -28,6 +28,8 @@ Créez une balise de conversion distincte pour chaque ensemble de mesures dont v
 >Cette fonctionnalité n’ajoute pas de balises d’image ni de balises [!DNL JavaScript] aux pages web de l’annonceur. Fournissez les balises à l’annonceur ou à l’agence avec une liste de pages web sur lesquelles les insérer. Les balises doivent être ajoutées conformément à la procédure normale de l’annonceur pour la mise à jour des pages web.
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
 
 1. Dans la barre d&#39;outils principale, cliquez sur **[!UICONTROL Conversion Tag]**.
 
@@ -99,7 +101,7 @@ Les tâches suivantes sont nécessaires pour configurer les balises de suivi des
 
    1. Dans la section Configuration d’événement :
 
-      1. Sélectionnez les valeurs suivantes :
+      1. Select les valeurs suivantes :
 
          **Extension :** `Core`
 

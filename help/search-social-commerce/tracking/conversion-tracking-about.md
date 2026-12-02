@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '854'
+source-wordcount: '894'
 ht-degree: 0%
 ---
 # Options de suivi des conversions pour Search, Social et Commerce
@@ -34,6 +34,8 @@ Search, Social et Commerce peuvent utiliser les données de conversion qui sont 
 * **Conversions Adobe Analytics :** l’annonceur utilise le suivi Adobe Analytics pour toutes les conversions. Cette option nécessite une intégration Adobe Advertising-Adobe Analytics. Pour plus d’informations, voir « [Suivi des conversions Adobe Analytics](conversion-tracking-analytics.md) ».
 
 * **[!DNL Google Analytics]conversions :** L’annonceur utilise la balise [!DNL Google Analytics] pour suivre toutes les conversions. Pour plus d’informations sur les conversions automatiquement synchronisées, voir « [[!DNL Google Ads] données de conversion dans Search, Social et Commerce](google-conversion-data.md) ».
+
+* **[!DNL ChatGPT Ads]conversions :** l’annonceur [&#x200B; crée et implémente un [!DNL ChatGPT Ads] pixel](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md) et [crée des événements de conversion](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md) pour le compte publicitaire. Les conversions suivies par [!DNL ChatGPT Ads], les conversions de clics publicitaires et les conversions d’affichage publicitaire sont disponibles dans la vue [[!UICONTROL Campaigns]](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-view-about). Cette configuration est distincte du [suivi basé sur le suffixe de la page de destination et des [!DNL Analytics] rapports](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#account-details).
 
 * **Conversions suivies par l’annonceur :** (clients Search, Social et Commerce uniquement) L’annonceur fournit à Search, Social et Commerce un fichier de flux avec n’importe quelle combinaison de données de conversion en ligne et hors ligne. Voir « [Suivi des conversions à l’aide d’un flux d’ID de FE](feed-efid.md) » et « [Suivi des conversions à l’aide d’un flux d’ID de transaction](feed-transaction-id.md) ».
 

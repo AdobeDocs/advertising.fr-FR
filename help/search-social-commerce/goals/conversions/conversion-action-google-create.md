@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '512'
+source-wordcount: '515'
 ht-degree: 0%
 ---
 # (Nouvelle interface utilisateur) Créer une action de conversion pour une conversion améliorée de [!DNL Google Ads] pour les prospects
@@ -34,13 +34,15 @@ La prise en charge n’est pas disponible pour les comptes [!DNL Microsoft Adver
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
+
 1. Au-dessus du tableau de données, cliquez sur **[!UICONTROL Set up Conversion]**.
 
 1. Spécifiez les [paramètres de l’action de conversion](#conversion-action-settings-google).
 
-   1. Sélectionnez [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*.
+   1. Select du [!UICONTROL Setup Method] *[!UICONTROL Create Conversion]*.
 
-   1. Sélectionnez le compte, puis sélectionnez le type de conversion : *[!UICONTROL Import conversion]*.
+   1. Select du compte, puis sélectionnez le type de conversion : *[!UICONTROL Import conversion]*.
 
    1. Cliquez sur **[!UICONTROL Next]**.
 
@@ -70,7 +72,7 @@ La prise en charge n’est pas disponible pour les comptes [!DNL Microsoft Adver
 
 **[!UICONTROL Select Account]:** Compte [!DNL Google Ads] applicable.
 
-**[!UICONTROL Type of conversions]:** Type de conversion à suivre : sélectionnez *[!UICONTROL Import conversion]*. Tous les autres types sont utilisés pour créer des balises de suivi de conversion (et non des actions de conversion) pour d’autres types de conversions.
+**[!UICONTROL Type of conversions]:** Type de conversion à suivre : Select *[!UICONTROL Import conversion]*. Tous les autres types sont utilisés pour créer des balises de suivi de conversion (et non des actions de conversion) pour d’autres types de conversions.
 
 ### Section Paramètres de conversion
 
@@ -90,9 +92,9 @@ La prise en charge n’est pas disponible pour les comptes [!DNL Microsoft Adver
 
 **[!UICONTROL Count]:** [Nombre de conversions à comptabiliser par clic ou interaction](https://support.google.com/google-ads/answer/3438531): *[!UICONTROL Every (Recommended for every purchases because every purchase is valuable)]* ou *[!UICONTROL One (Recommended for leads, sign-ups and other conversions for which only the first interaction is valuable)]*.
 
-**[!UICONTROL Click-Through Conversion Window]:** le nombre maximal de jours après une interaction publicitaire pour lequel les conversions sont enregistrées. Pour les campagnes de recherche, d’affichage et d’achat, la fenêtre peut être comprise entre 1 et 90 jours. Sélectionnez un nombre ou sélectionnez **[!UICONTROL Custom]** et saisissez un nombre.
+**[!UICONTROL Click-Through Conversion Window]:** le nombre maximal de jours après une interaction publicitaire pour lequel les conversions sont enregistrées. Pour les campagnes de recherche, d’affichage et d’achat, la fenêtre peut être comprise entre 1 et 90 jours. Select un nombre ou sélectionnez **[!UICONTROL Custom]** et saisissez un nombre.
 
-**[!UICONTROL View-Through Conversion Window]:** nombre maximal de jours après la consultation par un utilisateur de vos publicités pour lequel les conversions d’affichage publicitaire sont enregistrées. Pour les campagnes de recherche, d’affichage et d’achat, la fenêtre peut être comprise entre 1 et 90 jours. Sélectionnez un nombre ou sélectionnez **[!UICONTROL Custom]** et saisissez un nombre.
+**[!UICONTROL View-Through Conversion Window]:** nombre maximal de jours après la consultation par un utilisateur de vos publicités pour lequel les conversions d’affichage publicitaire sont enregistrées. Pour les campagnes de recherche, d’affichage et d’achat, la fenêtre peut être comprise entre 1 et 90 jours. Select un nombre ou sélectionnez **[!UICONTROL Custom]** et saisissez un nombre.
 
 **[!UICONTROL Attribution Model]:** [Le modèle d’attribution qui détermine le crédit accordé à chaque interaction publicitaire](https://support.google.com/google-ads/answer/6259715?sjid=8211249329930775138) : *[!UICONTROL Data driven]* ou *[!UICONTROL Last click]*.
 
