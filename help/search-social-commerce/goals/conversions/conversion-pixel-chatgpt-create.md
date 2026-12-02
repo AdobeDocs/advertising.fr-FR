@@ -40,9 +40,9 @@ Pour plus d’informations sur le fonctionnement de la mesure de conversion dans
 
 1. Cliquez sur **[!UICONTROL Create pixel]**.
 
-1. Dans la boîte de dialogue **[!UICONTROL Copy Pixel Code]**, cliquez sur ![Copier le code des pixels](/help/search-social-commerce/assets/clone-new.png "Copier le code des pixels ")**[!UICONTROL Copy pixel code]**en regard du code.
+1. Dans la boîte de dialogue **[!UICONTROL Copy Pixel Code]**, cliquez sur ![Copier le code des pixels](/help/search-social-commerce/assets/clone-new.png "Copier le code des pixels ")**[!UICONTROL Copy pixel code]**&#x200B;en regard du code.
 
-   Pour copier le **[!UICONTROL Pixel ID]** séparément, cliquez sur ![Copier l’ID du pixel](/help/search-social-commerce/assets/clone-new.png "Copier l’ID du pixel ")**[!UICONTROL Copy pixel ID]**à côté de l’ID.
+   Pour copier le **[!UICONTROL Pixel ID]** séparément, cliquez sur ![Copier l’ID du pixel](/help/search-social-commerce/assets/clone-new.png "Copier l’ID du pixel ")**[!UICONTROL Copy pixel ID]**&#x200B;à côté de l’ID.
 
 1. Ajoutez le code copié à chaque page de votre site web sur laquelle vous souhaitez mesurer l’activité et les conversions. Suivez les [!DNL OpenAI] [instructions de mesure de conversion](https://help.openai.com/en/articles/20001409-conversion-measurement) pour implémenter le pixel et les événements que vous souhaitez suivre.
 

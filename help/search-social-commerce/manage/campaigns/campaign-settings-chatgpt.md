@@ -89,7 +89,7 @@ Les audiences qui sont toujours en cours de traitement, qui n’ont pas d’util
 
 **[!UICONTROL Enable Tracking]:** Indique si le suivi basé sur les suffixes de page de destination doit être activé de [!UICONTROL Search, Social, & Commerce Tracking] pour la campagne. Les nouvelles campagnes utilisent initialement le paramètre de tracking du compte. Vous pouvez modifier le paramètre d’une campagne individuelle.
 
-Pour envoyer des données de campagne à [!DNL Adobe Analytics], sélectionnez également les suites de rapports dans l’onglet [[!UICONTROL Set up Adobe Analytics] des paramètres du compte ](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics).
+Pour envoyer des données de campagne à [!DNL Adobe Analytics], sélectionnez également les suites de rapports dans l’onglet [[!UICONTROL Set up Adobe Analytics] des paramètres du compte &#x200B;](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics).
 
 >[!MORELIKETHIS]
 >

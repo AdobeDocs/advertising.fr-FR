@@ -276,7 +276,7 @@ Pour les comptes [!DNL ChatGPT Ads], l’onglet est nommé **[!UICONTROL Enter A
 
 **[!UICONTROL Access Key]:** ([!DNL ChatGPT Ads] comptes uniquement ; obligatoire) Clé d’accès utilisée pour se connecter au compte publicitaire. [!DNL ChatGPT Ads] comptes n’utilisent pas d’authentification contextuelle.
 
-**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking] :** ([!DNL ChatGPT Ads] comptes uniquement) S’il faut activer le suivi basé sur le suffixe de la page de destination. Le suivi est désactivé par défaut pour les nouveaux comptes. Vous pouvez également configurer le suivi de campagnes individuelles sur l’onglet [!UICONTROL Campaign Tracking] de la campagne [2}.](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)
+**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking] :** ([!DNL ChatGPT Ads] comptes uniquement) S’il faut activer le suivi basé sur le suffixe de la page de destination. Le suivi est désactivé par défaut pour les nouveaux comptes. Vous pouvez également configurer le suivi de campagnes individuelles sur l’onglet [!UICONTROL Campaign Tracking] de la campagne [2&rbrace;.](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)
 
 Pour spécifier des paramètres d’URL de page de destination supplémentaires, utilisez [campaign-level [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) ou [ad group-level [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md).
 
