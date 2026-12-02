@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # (Nouvelle interface utilisateur) Générer et implémenter une balise de suivi des conversions Adobe Advertising
@@ -28,6 +28,8 @@ Créez une balise de conversion distincte pour chaque ensemble de mesures dont v
 >Cette fonctionnalité n’ajoute pas de balises d’image ni de balises [!DNL JavaScript] aux pages web de l’annonceur. Fournissez les balises à l’annonceur ou à l’agence avec une liste de pages web sur lesquelles les insérer. Les balises doivent être ajoutées conformément à la procédure normale de l’annonceur pour la mise à jour des pages web.
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
 
 1. Dans la barre d&#39;outils principale, cliquez sur **[!UICONTROL Conversion Tag]**.
 
@@ -77,13 +79,13 @@ Lorsque plusieurs mesures sont suivies, elles sont rejointes par une esperluette
 
 Vous pouvez configurer le suivi des conversions pour Search, Social et Commerce à l’aide des balises dans Adobe Experience Platform. Les balises sont disponibles pour les clients Adobe CX Enterprise en tant que fonctionnalité à valeur ajoutée incluse.
 
-Les tâches suivantes sont nécessaires pour configurer les balises de suivi des conversions pour Search, Social et Commerce à partir de l’interface utilisateur d’Experience Platform ou de l’interface utilisateur de la collecte de données Experience Platform. Pour obtenir des informations complètes et des instructions sur la configuration des balises, consultez le guide Experience Platform Tags, en commençant par la « [présentation des balises](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/home) » et le « [guide de démarrage rapide](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/get-started/quick-start) ».
+Les tâches suivantes sont nécessaires pour configurer les balises de suivi des conversions pour Search, Social et Commerce à partir de l’interface utilisateur d’Experience Platform ou de l’interface utilisateur de la collecte de données Experience Platform. Pour obtenir des informations complètes et des instructions sur la configuration des balises, consultez le guide Experience Platform Tags, en commençant par la « [présentation des balises](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home) » et le « [guide de démarrage rapide](https://experienceleague.adobe.com/en/docs/experience-platform/tags/get-started/quick-start) ».
 
 >[!PREREQUISITES]
 >
 >Pour installer l’extension de balise requise, demandez à l’administrateur de votre organisation d’accéder aux fonctionnalités de collecte de données de l’interface utilisateur, y compris l’autorisation `manage_properties`.
 
-1. À partir de l’[interface utilisateur de la collecte de données](https://experience.adobe.com/#/data-collection/), installez l’[extension](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/ui/extensions/overview) Adobe Advertising :
+1. À partir de l’[interface utilisateur de la collecte de données](https://experience.adobe.com/#/data-collection/), installez l’[extension](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview) Adobe Advertising :
 
    1. Dans la propriété applicable, ouvrez le catalogue d’extensions et sélectionnez **Adobe Advertising**.
 
@@ -99,7 +101,7 @@ Les tâches suivantes sont nécessaires pour configurer les balises de suivi des
 
    1. Dans la section Configuration d’événement :
 
-      1. Sélectionnez les valeurs suivantes :
+      1. Select les valeurs suivantes :
 
          **Extension :** `Core`
 
@@ -131,7 +133,7 @@ Les tâches suivantes sont nécessaires pour configurer les balises de suivi des
 
          **Nom de la propriété de conversion :** Nom de la propriété de conversion (par exemple, `form_completes`).
 
-         **Valeur :** valeur numérique de la propriété de conversion (par exemple `1` pour effectuer le suivi de form_completes) ou choisir un [élément de données existant](https://experienceleague.adobe.com/fr/docs/experience-platform/tags/ui/data-elements).
+         **Valeur :** valeur numérique de la propriété de conversion (par exemple `1` pour effectuer le suivi de form_completes) ou choisir un [élément de données existant](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/data-elements).
 
       1. Cliquez Sur **Conserver Les Modifications**.
 

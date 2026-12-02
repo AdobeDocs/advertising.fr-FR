@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '908'
 ht-degree: 0%
 ---
 # Chargement des données de conversion hors ligne pour les conversions améliorées
@@ -30,15 +30,17 @@ Vous pouvez charger vos données de conversion hors ligne propriétaires, y comp
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
+
 1. Au-dessus du tableau de données, cliquez sur **[!UICONTROL Set up Conversion]**.
 
 1. Spécifiez les paramètres de chargement des données :
 
    1. Dans l’onglet [!UICONTROL Basic Details] :
 
-      1. Sélectionnez [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*.
+      1. Select du [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*.
 
-      1. Sélectionnez le [!UICONTROL Platform] : *[!UICONTROL Google]* ou *[!UICONTROL Microsoft]*.
+      1. Select du [!UICONTROL Platform] : *[!UICONTROL Google]* ou *[!UICONTROL Microsoft]*.
 
       1. Cliquez sur **[!UICONTROL Next]**.
 
@@ -48,7 +50,7 @@ Vous pouvez charger vos données de conversion hors ligne propriétaires, y comp
 
          Vous pouvez modifier le fichier pour inclure vos données et enregistrer vos modifications, puis charger le fichier vers le compte réseau d’annonces spécifié.
 
-      1. Sélectionnez le compte réseau publicitaire sur lequel les données seront chargées.
+      1. Select compte réseau publicitaire sur lequel les données seront chargées.
 
       1. Dans la zone [!UICONTROL Upload Conversion File], effectuez l’une des opérations suivantes :
 
@@ -64,7 +66,7 @@ Vous pouvez charger vos données de conversion hors ligne propriétaires, y comp
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]**, puis sur l’onglet **[!UICONTROL Upload]**.
 
-1. Sélectionnez le réseau publicitaire, puis le compte.
+1. Select du réseau publicitaire, puis du compte.
 
 1. (Facultatif) Pour télécharger un modèle contenant tous les [champs de données obligatoires](#enhanced-conversions-leads-data) au format [!DNL Microsoft Excel], cliquez sur **[!UICONTROL View Template]**, puis téléchargez le fichier conformément à la procédure normale de votre navigateur.
 

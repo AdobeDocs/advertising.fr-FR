@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '932'
+source-wordcount: '950'
 ht-degree: 0%
 ---
 # (Nouvelle interface utilisateur) Gérer les mesures de conversion d’un annonceur
@@ -59,7 +59,9 @@ Dans la liste des mesures de conversion disponibles, chaque utilisateur ayant ac
 
 ## Affichage des mesures de conversion suivies pour un annonceur
 
-* Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
 
 Toutes les mesures de conversion qui ont été collectées pour l’annonceur, ainsi que tous les noms d’affichage différents qui leur ont été attribués, sont répertoriés. Chaque ligne de mesure inclut la source de la mesure.
 
@@ -75,7 +77,9 @@ Vous ne pouvez pas supprimer un nom d’affichage existant.
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
-1. Filtrez la liste [&#x200B; à partir de la barre d’outils](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) ou d’un en-tête de colonne [&#128279;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md).
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
+
+1. Filtrez la liste [ à partir de la barre d’outils](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) ou d’un en-tête de colonne [](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md).
 
 1. Dans la colonne **[!UICONTROL Conversion Display Name]** pour la mesure, placez le curseur sur le nom de la mesure, puis cliquez sur **...** > **[!UICONTROL Rename]**.
 
@@ -91,9 +95,11 @@ Vous ne pouvez pas supprimer un nom d’affichage existant.
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
+
    Toutes les mesures de conversion qui ont été collectées pour l’annonceur, ainsi que tous les noms différents qui ont été spécifiés pour l’affichage, sont répertoriés.
 
-1. (Facultatif) Filtrez la liste [&#x200B; à partir de la barre d’outils](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) ou d’un en-tête de colonne [&#128279;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md).
+1. (Facultatif) Filtrez la liste [ à partir de la barre d’outils](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) ou d’un en-tête de colonne [](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md).
 
 1. Modifiez les mesures de conversion disponibles pour les vues et les rapports de gestion :
 
@@ -101,9 +107,9 @@ Vous ne pouvez pas supprimer un nom d’affichage existant.
 
    * Pour afficher ou masquer plusieurs mesures, procédez comme suit :
 
-     1. Cochez la case en regard de chaque mesure de conversion.
+     1. Select la case à cocher en regard de chaque mesure de conversion.
 
-        Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Sélectionner plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
+        Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Select plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
 
      1. Dans la barre d’outils des actions en masse, cliquez sur ![Visibilité](/help/search-social-commerce/assets/visible.png "Visibilité") pour afficher les mesures ou sur ![Visibilité désactivée](/help/search-social-commerce/assets/visibility-off.png "Visibilité désactivée") pour masquer les mesures.
 
@@ -116,6 +122,8 @@ Vous pouvez télécharger les informations suivantes sur vos conversions suivies
 ### Générer un rapport avec les lignes de données filtrées
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
 
 1. Indiquez les conversions dont vous souhaitez télécharger les données :
 
@@ -139,6 +147,8 @@ Vous pouvez télécharger les informations suivantes sur vos conversions suivies
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
+
 1. Dans la barre d’outils située au-dessus du tableau de données, cliquez sur ![Télécharger le rapport](/help/search-social-commerce/assets/download.png "Télécharger le rapport") **[!UICONTROL Reports]**.
 
 1. Dans la liste [!UICONTROL Recently Generated] de la boîte de dialogue [!UICONTROL Grid Reports], cliquez sur ![Télécharger](/help/search-social-commerce/assets/download.png "Télécharger") en regard du nom du fichier.
@@ -148,6 +158,8 @@ Vous pouvez télécharger les informations suivantes sur vos conversions suivies
 ### Supprimer un rapport terminé
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Cliquez sur l’onglet **[!UICONTROL Other Networks]**.
 
 1. Dans la barre d’outils située au-dessus du tableau de données, cliquez sur ![Télécharger](/help/search-social-commerce/assets/download.png "Télécharger") **[!UICONTROL Reports]**.
 

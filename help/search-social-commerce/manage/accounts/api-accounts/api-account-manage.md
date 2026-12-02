@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '3256'
+source-wordcount: '3377'
 ht-degree: 0%
 ---
 # (Nouvelle interface utilisateur) Gérer les comptes réseau publicitaire via une connexion API
@@ -122,9 +122,9 @@ Pour activer ou désactiver l’activité sur un compte, modifier les paramètre
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]** \> **[!UICONTROL Accounts]**.
 
-1. Sélectionnez le compte de l’une des manières suivantes :
+1. Select du compte de l’une des manières suivantes :
 
-   * Cochez la case en regard du nom du compte, puis cliquez sur **[!UICONTROL Edit]** dans la barre d’outils des actions en masse.
+   * Select la case à cocher en regard du nom du compte, puis cliquez sur **[!UICONTROL Edit]** dans la barre d’outils des actions en bloc.
 
    * Placez le curseur sur le nom du compte, cliquez sur **...**, puis sur **[!UICONTROL Edit]**.
 
@@ -154,7 +154,7 @@ Pour actualiser la connexion au réseau publicitaire ou mettre à jour les autor
 
    * (Lorsque les autorisations sont manquantes) Cliquez sur l’icône d’avertissement dans la colonne **[!UICONTROL Access Level]**, puis sur **[!UICONTROL Update Access]**.
 
-   * (Dans les paramètres du compte) Cochez la case en regard du nom du compte et cliquez sur **[!UICONTROL Edit]** dans la barre d’outils des actions en masse, ou maintenez le curseur sur le nom du compte, cliquez sur **...**, puis cliquez sur **[!UICONTROL Edit]**. Sur l&#39;onglet **[!UICONTROL Account Details]**, dans **[!UICONTROL Account Authentication]**, cliquez sur **[!UICONTROL Re authenticate]**.
+   * (Dans les paramètres du compte) Select la case en regard du nom du compte et cliquez sur **[!UICONTROL Edit]** dans la barre d’outils des actions en masse, ou maintenez le curseur sur le nom du compte, cliquez sur **...**, puis cliquez sur **[!UICONTROL Edit]**. Sur l&#39;onglet **[!UICONTROL Account Details]**, dans **[!UICONTROL Account Authentication]**, cliquez sur **[!UICONTROL Re authenticate]**.
 
 1. Ouvrez une session dans la fenêtre contextuelle à l’aide des informations d’identification de l’annonceur et accordez l’accès au compte demandé.
 
@@ -172,17 +172,17 @@ Lorsque vous activez un compte de réseau publicitaire, Search, Social et Commer
 
    * (Dans la vue [!UICONTROL Accounts]) :
 
-     * (Pour activer le compte) Cochez la case en regard du nom du compte, puis cliquez sur **[!UICONTROL Enable]** dans la barre d’outils des actions en bloc.
+     * (Pour activer le compte) Select la case à cocher en regard du nom du compte, puis cliquez sur **[!UICONTROL Enable]** dans la barre d’outils des actions en bloc.
 
-     * (Pour désactiver le compte) Cochez la case en regard du nom du compte, puis cliquez sur **[!UICONTROL Disable]** dans la barre d’outils des actions en bloc.
+     * (Pour désactiver le compte) Select la case à cocher en regard du nom du compte, puis cliquez sur **[!UICONTROL Disable]** dans la barre d’outils des actions en bloc.
 
    * (Dans les paramètres du compte) :
 
-     1. Sélectionnez le compte de l’une des manières suivantes :
+     1. Select du compte de l’une des manières suivantes :
 
         * Placez le curseur sur le nom du compte, cliquez sur **...**, puis sur **[!UICONTROL Edit]**.
 
-        * Cochez la case en regard du nom du compte, puis cliquez sur **[!UICONTROL Edit]** dans la barre d’outils des actions en masse.
+        * Select la case à cocher en regard du nom du compte, puis cliquez sur **[!UICONTROL Edit]** dans la barre d’outils des actions en bloc.
 
      1. Dans l’onglet **[!UICONTROL Account Details]**, activez **[!UICONTROL Account Enabled]** pour activer le compte ou désactivez-le pour désactiver le compte.
 
@@ -262,7 +262,9 @@ Les paramètres du compte varient selon le réseau publicitaire. Il se peut que 
 
 (Visible lorsque vous créez un compte qui utilise l’authentification par fenêtre contextuelle) Connectez-vous au réseau publicitaire à l’aide des informations d’identification de l’annonceur. L’onglet affiche le statut de la connexion et comprend **[!UICONTROL Open login again]** pour rouvrir la fenêtre contextuelle de connexion.
 
-### Onglet [!UICONTROL Select Accounts]/[!UICONTROL Account Details]
+### Onglet [!UICONTROL Select Accounts]/[!UICONTROL Account Details] {#account-details}
+
+Pour les comptes [!DNL ChatGPT Ads], l’onglet est nommé **[!UICONTROL Enter Account Details]**.
 
 **[!UICONTROL Account Name]:** nom à afficher pour le compte dans Search, Social et Commerce.
 
@@ -271,6 +273,16 @@ Les paramètres du compte varient selon le réseau publicitaire. Il se peut que 
 >Si vous disposez d’une intégration Search, Social et Commerce-Adobe Analytics et que vous modifiez le nom du compte de recherche, demandez à l’équipe chargée de votre compte Adobe de mettre à jour le mappage.
 
 **[!UICONTROL Linked Ad Accounts]:** (visible lorsque vous créez un compte qui utilise l’authentification par fenêtre contextuelle) Compte réseau publicitaire à synchroniser. Faites votre choix parmi les comptes publicitaires liés à votre connexion réseau.
+
+**[!UICONTROL Access Key]:** ([!DNL ChatGPT Ads] comptes uniquement ; obligatoire) Clé d’accès utilisée pour se connecter au compte publicitaire. [!DNL ChatGPT Ads] comptes n’utilisent pas d’authentification contextuelle.
+
+**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking] :** ([!DNL ChatGPT Ads] comptes uniquement) S’il faut activer le suivi basé sur le suffixe de la page de destination. Le suivi est désactivé par défaut pour les nouveaux comptes. Vous pouvez également configurer le suivi de campagnes individuelles sur l’onglet [!UICONTROL Campaign Tracking] de la campagne [2}.](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)
+
+Pour spécifier des paramètres d’URL de page de destination supplémentaires, utilisez [campaign-level [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) ou [ad group-level [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md).
+
+>[!NOTE]
+>
+>Pour [!DNL ChatGPT Ads], cette configuration du suivi est distincte de la création d’un [pixel](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md) et de [événements de conversion](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md). Pour envoyer des données de campagne à [!DNL Adobe Analytics], sélectionnez également les suites de rapports dans l’onglet [[!UICONTROL Set up Adobe Analytics]](#adobe-analytics).
 
 **[Détails de connexion]:** ([!DNL Yandex] comptes uniquement) Informations d’identification du compte à utiliser :
 
@@ -298,6 +310,8 @@ Les paramètres du compte varient selon le réseau publicitaire. Il se peut que 
 
 ## Onglet [!UICONTROL Setup Tracking]
 
+*Non disponible pour [!DNL ChatGPT Ads] comptes. Configurez plutôt le suivi sur l’onglet [[!UICONTROL Enter Account Details]](#account-details).*
+
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 
 **[!UICONTROL Search, Social, & Commerce Tracking]:** Activation ou non du suivi à l’aide du service de suivi des conversions Adobe Advertising. Cette méthode génère des identifiants de suivi des clics uniques et redirige les utilisateurs vers le serveur Adobe Advertising à des fins de suivi avant de les envoyer à la page de destination du client. Cette méthode comporte des options de tracking par défaut que vous pouvez éventuellement personnaliser. Vous pouvez également spécifier des paramètres à ajouter à chaque URL.
@@ -320,7 +334,7 @@ Pour activer cette fonctionnalité, activez **[Activer le suivi]**.
 >* Si vous passez de [!UICONTROL Standard] à [!UICONTROL Token], ou vice versa, vous devez régénérer les URL de suivi pour le compte.
 >* Vous pouvez remplacer le paramètre au niveau du compte au niveau de la campagne.
 
-**[!UICONTROL Auto Update]:** (lorsque le suivi Search, Social et Commerce est activé) Standardise vos URL de suivi à des fins de compatibilité entre les navigateurs et les serveurs. Search, Social et Commerce télécharge automatiquement les éléments suivants sur le réseau publicitaire lors de la synchronisation suivante : (a) paramètres de tracking Search, Social et Commerce pour les modèles de tracking et les mêmes paramètres ajoutés aux URL finales ou (b) nouvelles URL de destination incorporées avec le code de tracking Search, Social et Commerce. Pour les annonceurs et annonceuses disposant d’une intégration [Adobe Advertising-Adobe Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=fr) et d’une configuration AMO ID côté serveur (s_kwcid), le chargement inclut également [les paramètres AMO ID](/help/integrations/analytics/ids.md#amo-id) pour vos comptes [!DNL Google Ads] et [!DNL Microsoft Advertising]. Le paramètre par défaut au niveau du compte est hérité des paramètres de suivi de l’annonceur. Vous pouvez remplacer le paramètre au niveau du compte au niveau de la campagne.
+**[!UICONTROL Auto Update]:** (lorsque le suivi Search, Social et Commerce est activé) Standardise vos URL de suivi à des fins de compatibilité entre les navigateurs et les serveurs. Search, Social et Commerce télécharge automatiquement les éléments suivants sur le réseau publicitaire lors de la synchronisation suivante : (a) paramètres de tracking Search, Social et Commerce pour les modèles de tracking et les mêmes paramètres ajoutés aux URL finales ou (b) nouvelles URL de destination incorporées avec le code de tracking Search, Social et Commerce. Pour les annonceurs et annonceuses disposant d’une intégration [Adobe Advertising-Adobe Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html) et d’une configuration AMO ID côté serveur (s_kwcid), le chargement inclut également [les paramètres AMO ID](/help/integrations/analytics/ids.md#amo-id) pour vos comptes [!DNL Google Ads] et [!DNL Microsoft Advertising]. Le paramètre par défaut au niveau du compte est hérité des paramètres de suivi de l’annonceur. Vous pouvez remplacer le paramètre au niveau du compte au niveau de la campagne.
 
 Les URL de tracking ne sont mises à jour quotidiennement que pour les entités désynchronisées (c’est-à-dire les nouvelles entités ajoutées et les entités existantes dont les propriétés ont été modifiées). Par conséquent, si vous modifiez ce paramètre de désactivé à activé pour un annonceur/compte/campagne existant, les URL de suivi ne sont pas mises à jour pour les entités existantes qui sont déjà synchronisées. Pour ajouter le tracking aux URL des entités existantes non synchronisées, contactez l’équipe de votre compte Adobe et demandez un processus de synchronisation manuel unique. Le processus de chargement automatique gère les modifications futures.
 
@@ -365,11 +379,13 @@ Les comptes qui utilisent le suivi des clics d’Adobe Advertising doivent inclu
 >* Le modèle de suivi au niveau le plus granulaire remplace les valeurs à tous les niveaux supérieurs. Par exemple, si les paramètres du compte et les paramètres des mots-clés incluent tous deux une valeur, la valeur du mot-clé est appliquée.
 >* Si vous mettez à jour un modèle de suivi au niveau de l’annonce, du lien du site ou du mot-clé, les annonces pertinentes sont envoyées à nouveau pour révision. Vous pouvez mettre à jour vos modèles de suivi au niveau du compte, de la campagne ou du groupe publicitaire sans envoyer à nouveau vos publicités pour approbation.
 
-## Onglet [!UICONTROL Set up Adobe Analytics]
+## Onglet [!UICONTROL Set up Adobe Analytics] {#adobe-analytics}
 
 Ces paramètres sont disponibles pour les annonceurs avec une [[!DNL Adobe Analytics for Advertising] intégration](/help/integrations/analytics/overview.md).
 
 **[!UICONTROL Adobe Analytics Report Suite]:** (facultatif) Une ou plusieurs suites de rapports Analytics auxquelles Search, Social et Commerce envoient les données qu’ils collectent sur le réseau publicitaire, y compris les classifications d’entités et les données de clics pour le compte. Cette fonctionnalité est disponible uniquement pour les réseaux publicitaires pris en charge.<!-- What are the repercussions of changing the suites? Timing of updated data? -->
+
+Pour les comptes [!DNL ChatGPT Ads], sélectionnez les suites de rapports pour recevoir les données de la campagne et activez **[!UICONTROL Enable Tracking]** dans l’onglet [[!UICONTROL Enter Account Details]](#account-details).
 
 Pour que les données apparaissent dans les suites de rapports, (a) la fonction d’ID AMO côté serveur doit être configurée pour le compte ou (b) le paramètre au niveau de l’annonceur sur « [!UICONTROL Enable Advertising reporting in Analytics] » doit être activé. En outre, le compte [!DNL Analytics] de l’annonceur doit être configuré pour recevoir des données de Search, Social et Commerce. Pour plus d’informations, contactez l’équipe chargée de votre compte Adobe.
 

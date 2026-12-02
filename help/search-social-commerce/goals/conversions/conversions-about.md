@@ -13,14 +13,18 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '114'
+source-wordcount: '149'
 ht-degree: 0%
 ---
 # (Nouvelle interface utilisateur) Fonctionnalités disponibles pour la gestion des mesures de conversion
 
-Dans la vue [!UICONTROL Goals] > [!UICONTROL Conversions], vous pouvez effectuer les opérations suivantes :
+La vue [!UICONTROL Goals] > [!UICONTROL Conversions] comporte des onglets distincts pour [!UICONTROL Other Networks] et [!UICONTROL ChatGPT Ads].
+
+## Onglet [!UICONTROL Other Networks]
+
+À partir de cet onglet, vous pouvez effectuer les opérations suivantes :
 
 * [Générer une balise de suivi des conversions Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
 
@@ -37,3 +41,11 @@ Dans la vue [!UICONTROL Goals] > [!UICONTROL Conversions], vous pouvez effectuer
 * [Créez des actions de conversion pour [!DNL Google Ads] les conversions améliorées pour les prospects](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md) à suivre pour les comptes [!DNL Google Ads] individuels.
 
 * [Chargez des données de conversion propriétaires hors ligne](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) pour les mapper à vos [!DNL Google Ads] conversions améliorées existantes pour les prospects et [[!DNL Microsoft Advertising] conversions améliorées](https://help.ads.microsoft.com/#apex/ads/en/60178).
+
+## Onglet [!UICONTROL ChatGPT Ads]
+
+À partir de cet onglet, vous pouvez effectuer les opérations suivantes pour un compte [!DNL ChatGPT Ads] sélectionné :
+
+* [Créez un pixel et copiez son code](conversion-pixel-chatgpt-create.md).
+
+* [Créez des événements de conversion](conversion-event-chatgpt-create.md) à associer aux campagnes.
