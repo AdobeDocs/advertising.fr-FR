@@ -121,7 +121,7 @@ Pour une campagne avec l’objectif [!UICONTROL Conversions], commencez par [cr�
 
 * Les campagnes avec l’objectif [!UICONTROL Reach] ou [!UICONTROL Clicks] peuvent éventuellement suivre plusieurs événements. Vous pourrez modifier les événements sélectionnés ultérieurement.
 
-**[!UICONTROL Enable Tracking]:** Indique si le suivi basé sur les suffixes de page de destination doit être activé pour la campagne. Par défaut, les nouvelles campagnes utilisent le paramètre de tracking du compte [1}. ](account-manage.md#account-settings)Vous pouvez modifier le paramètre de tracking d’une campagne individuelle.
+**[!UICONTROL Enable Tracking]:** Indique si le suivi basé sur les suffixes de page de destination doit être activé pour la campagne. Par défaut, les nouvelles campagnes utilisent le paramètre de tracking du compte [1&rbrace;. &#x200B;](account-manage.md#account-settings)Vous pouvez modifier le paramètre de tracking d’une campagne individuelle.
 
 Lorsque vous activez le suivi, DSP gère le paramètre de suivi `ef_id` dans le suffixe de page de destination qu’il envoie à [!DNL OpenAI]. Pour les comptes disposant d’une intégration Adobe Analytics, DSP gère également le paramètre d’ID AMO (`s_kwcid`). Pour la mesure Adobe Analytics, vous pouvez confirmer les [!DNL Analytics] suites de rapports auxquelles les données du compte [!DNL ChatGPT Ads] sont envoyées dans [les paramètres du compte](account-manage.md#account-settings).
 
