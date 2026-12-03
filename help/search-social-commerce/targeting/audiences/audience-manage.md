@@ -212,7 +212,7 @@ Une audience [!DNL Google Ads] distincte est créée pour chaque segment [!DNL A
 
    1. Demandez à un administrateur ou à un gestionnaire de compte [!DNL Adobe] d’activer les audiences de correspondance client pour l’annonceur.
 
-   1. Implémentez [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} version 2.0 ou ultérieure.
+   1. Implémentez [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=fr){target="_blank"} version 2.0 ou ultérieure.
 
    1. Déployez la balise suivante aussi haut que possible sur les pages web de l’annonceur à partir desquelles l’audience doit être suivie :
 
