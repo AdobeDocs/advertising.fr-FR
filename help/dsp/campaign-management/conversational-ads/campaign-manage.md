@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1539'
+source-wordcount: '1660'
 ht-degree: 0%
 ---
 # Gérer [!DNL ChatGPT Ads] campagnes publicitaires conversationnelles, groupes publicitaires et publicités
@@ -120,6 +120,14 @@ Pour une campagne avec l’objectif [!UICONTROL Conversions], commencez par [cr�
 * Les campagnes avec l’objectif [!UICONTROL Conversions] nécessitent un événement pour l’optimisation. Vous ne pouvez pas modifier l’événement après avoir créé la campagne.
 
 * Les campagnes avec l’objectif [!UICONTROL Reach] ou [!UICONTROL Clicks] peuvent éventuellement suivre plusieurs événements. Vous pourrez modifier les événements sélectionnés ultérieurement.
+
+**[!UICONTROL Enable Tracking]:** Indique si le suivi basé sur les suffixes de page de destination doit être activé pour la campagne. Par défaut, les nouvelles campagnes utilisent le paramètre de tracking du compte [1&rbrace;. &#x200B;](account-manage.md#account-settings)Vous pouvez modifier le paramètre de tracking d’une campagne individuelle.
+
+Lorsque vous activez le suivi, DSP gère le paramètre de suivi `ef_id` dans le suffixe de page de destination qu’il envoie à [!DNL OpenAI]. Pour les comptes disposant d’une intégration Adobe Analytics, DSP gère également le paramètre d’ID AMO (`s_kwcid`). Pour la mesure Adobe Analytics, vous pouvez confirmer les [!DNL Analytics] suites de rapports auxquelles les données du compte [!DNL ChatGPT Ads] sont envoyées dans [les paramètres du compte](account-manage.md#account-settings).
+
+Le paramètre [!UICONTROL Enable Tracking] est distinct du pixel de suivi [!DNL OpenAI] et des événements de conversion.
+
+**[!UICONTROL Landing page suffix]:** (facultatif) paramètres supplémentaires à ajouter à l’URL de la page de destination, tels que `utm_source=chatgpt&utm_medium=cpc`. Saisissez les paramètres sous la forme de `key=value` paires séparées par `&`, sans `?` ou `&` de début et sans espaces.
 
 **[!UICONTROL Locations]:** (facultatif) Un ou plusieurs pays, états ou villes à cibler. Pour cibler tous les emplacements pris en charge, à l’exception des exclusions, laissez ce paramètre vide. Pour trouver un emplacement, saisissez au moins deux caractères dans le nom, puis sélectionnez l’emplacement dans les résultats de la recherche.
 
@@ -285,6 +293,7 @@ Affichez à nouveau la liste des campagnes, des groupes d’annonces ou des anno
 
 >[!MORELIKETHIS]
 >
+>* [À propos [!DNL ChatGPT Ads] dans DSP](about.md)
 >* [Gérer les comptes publicitaires conversationnels](account-manage.md)
 >* [Créer un événement de conversion](conversion-event-create.md)
 >* [Gérer les audiences personnalisées](audience-manage.md)
