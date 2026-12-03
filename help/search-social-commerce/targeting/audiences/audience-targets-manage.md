@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '580'
+source-wordcount: '787'
 ht-degree: 0%
 ---
 # Gérer les cibles d’audience pour [!DNL Google Ads] et [!DNL Microsoft Advertising]
@@ -41,15 +41,11 @@ Une audience cible associe une audience existante à une campagne ou à un group
 
 La vue [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Targets] répertorie les cibles d’audience dans la vue filtrée pour l’annonceur sélectionné.
 
-L&#39;affichage des données nécessite l&#39;autorisation [!UICONTROL View Audiences]. La modification, le changement de statut et la suppression de cibles nécessitent l&#39;autorisation [!UICONTROL Edit Audience Targets].
+L&#39;affichage des données nécessite l&#39;autorisation [!UICONTROL View Audiences]. La création, la modification, le changement de statut et la suppression de cibles nécessitent l&#39;autorisation [!UICONTROL Edit Audience Targets].
 
 ### Actions disponibles
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience targets](#audience-targets-create)
--->
+* [Configurer les cibles d’audience](#audience-targets-create)
 
 * [Modifier les ajustements et le statut des enchères de la cible de l’audience](#audience-targets-edit)
 
@@ -57,45 +53,43 @@ Restricted to internal beta users:
 
 * [Copier toutes les données des lignes sélectionnées dans le presse-papiers](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience target creation.
+## Configurer les cibles d’audience {#audience-targets-create}
 
-## Configure audience targets {#audience-targets-create}
+La création de cibles nécessite l&#39;autorisation [!UICONTROL Edit Audience Targets].
 
-Creating targets requires the [!UICONTROL Edit Audience Targets] permission in addition to internal beta access.
+1. Dans le menu principal, cliquez sur **[!UICONTROL Targeting]>[!UICONTROL Audiences]**, puis sur l’onglet **[!UICONTROL Targets]**.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Targets]** tab.
+1. Cliquez sur **[!UICONTROL Create Target]**.
 
-1. Click **[!UICONTROL Create Target]**.
+1. Dans **[!UICONTROL Basic Settings]**, sélectionnez le réseau et le compte publicitaires.
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. Select une ou plusieurs audiences à partir du compte. Vous pouvez effectuer une recherche dans la liste.
 
-1. Select one or more audiences from the account. You can search the list.
+   Les audiences de correspondance de clients [!DNL Google Ads] sont disponibles uniquement pour les campagnes de recherche et d’achat.
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. Select au moins une campagne ou un groupe publicitaire à cibler :
 
-1. Select the campaigns or ad groups to target:
+   * Pour sélectionner une campagne, cliquez sur le cercle de sélection en regard de celle-ci dans la colonne **[!UICONTROL Campaigns]**.
 
-   * Select each applicable campaign or ad group for inclusion.
+   * Pour sélectionner des groupes publicitaires individuels, cliquez sur la flèche en regard d’une campagne pour afficher la colonne **[!UICONTROL Adgroups]**, puis cliquez sur le cercle de sélection en regard de chaque groupe publicitaire applicable.
 
-   * To view a campaign's ad groups, expand the campaign.
+   * Pour rechercher des campagnes ou des groupes publicitaires spécifiques, cliquez sur l’icône de filtre dans l’en-tête de colonne applicable et saisissez le texte à rechercher.
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   Vos sélections apparaissent sous **[!UICONTROL Included]** dans la zone **[!UICONTROL Selection]**. Vous pouvez sélectionner des campagnes et leurs groupes publicitaires indépendamment.
 
-   You can't configure a target for both a parent campaign and a child ad group that automatically uses the target.
+1. Cliquez sur **[!UICONTROL Review and Save]**.
 
-1. Click **[!UICONTROL Review and Save]**.
+1. Vérifiez les sélections. Pour apporter des modifications, cliquez sur **[!UICONTROL Edit]** dans la section appropriée.
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. Cliquez sur **[!UICONTROL Create]**.
 
-1. Click **[!UICONTROL Create]**.
-
-1. (Optional) [Set a bid adjustment](#audience-targets-edit) for the new targets.
--->
+Pour éventuellement définir un ajustement d&#39;enchères après la création des cibles, [modifiez les cibles](#audience-targets-edit).
 
 ## Modifier les ajustements et le statut des enchères de la cible de l’audience {#audience-targets-edit}
 
 Vous pouvez modifier une ou plusieurs cibles d’audience à la fois. Vos modifications s&#39;appliquent à toutes les cibles sélectionnées.
+
+Vous pouvez également modifier l&#39;ajustement d&#39;enchères d&#39;une seule cible directement dans le tableau de données en cliquant sur sa valeur dans la colonne **[!UICONTROL Bid Adjustment]**.
 
 >[!NOTE]
 >
@@ -109,15 +103,11 @@ Vous pouvez modifier une ou plusieurs cibles d’audience à la fois. Vos modifi
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL Edit]**.
 
-1. Modifiez le **[!UICONTROL Bid Modifier]** ou le **[!UICONTROL Status]**, ou les deux. Voir les [paramètres de modification](#audience-targets-edit-settings).
+1. Modifiez les [paramètres de la cible de l’audience](#audience-targets-edit-settings).
 
    Laissez un champ inchangé pour conserver la valeur existante.
 
-1. (Facultatif) Développez **[!UICONTROL ADDITIONAL DETAILS]** et saisissez **[!UICONTROL Project Name]** et **[!UICONTROL Description]**.
-
 1. Cliquez sur **[!UICONTROL Save]**.
-
-Vous pouvez également modifier l&#39;ajustement d&#39;enchères d&#39;une seule cible directement dans le tableau de données en cliquant sur sa valeur dans la colonne **[!UICONTROL Bid Adjustment]**.
 
 ## Modifier le statut des cibles d’audience ou les supprimer {#audience-targets-status}
 
@@ -147,7 +137,9 @@ Copiez les informations visibles dans les lignes sélectionnées, en fonction de
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL Copy]**.
 
-## Paramètres de modification de la cible de l’audience {#audience-targets-edit-settings}
+## Paramètres de la cible de l’audience {#audience-targets-edit-settings}
+
+*Cibles d’audience existantes*
 
 **[!UICONTROL Bid Modifier]:** Comment modifier l’ajustement de l’enchère de l’audience :
 
@@ -162,6 +154,12 @@ Pour [!UICONTROL Increase] et [!UICONTROL Decrease], saisissez une valeur non n�
 Pour une valeur définie, 0 % n’ajuste pas l’enchère. Les autres valeurs prises en charge sont comprises entre -90 % et 900 %. Par exemple, si l’enchère au niveau du mot-clé est de 1 USD et que l’ajustement de l’enchère de l’audience est de 50 %, l’enchère pour cette audience passe à 1,50 USD.
 
 **[!UICONTROL Status]:** Select **[!UICONTROL Active]** pour activer les enchères ou **[!UICONTROL Paused]** pour désactiver les enchères pour la cible.
+
+Lorsque vous modifiez une seule cible, son statut actuel est sélectionné. Lorsque vous modifiez plusieurs cibles, le champ affiche initialement **[!UICONTROL No change]**.
+
+**[!UICONTROL Project Name]:**. Nom facultatif de la tâche de modification, disponible dans **[!UICONTROL ADDITIONAL DETAILS]**. Un nom est généré automatiquement et vous pouvez le modifier.
+
+**[!UICONTROL Description]:** Description facultative de la tâche de modification, disponible dans **[!UICONTROL ADDITIONAL DETAILS]**.
 
 >[!MORELIKETHIS]
 >
