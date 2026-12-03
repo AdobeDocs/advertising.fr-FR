@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '196'
+source-wordcount: '198'
 ht-degree: 0%
 ---
 # Créer un événement de conversion pour [!DNL ChatGPT Ads]
@@ -47,5 +47,6 @@ Avant de créer un événement, [créez un pixel de suivi](conversion-pixel-crea
 
 >[!MORELIKETHIS]
 >
+>* [À propos [!DNL ChatGPT Ads] dans DSP](about.md)
 >* [Créer un pixel de suivi](conversion-pixel-create.md)
 >* [Gérer des campagnes publicitaires conversationnelles](campaign-manage.md)
