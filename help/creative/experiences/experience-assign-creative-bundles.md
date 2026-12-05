@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '460'
 ht-degree: 0%
 ---
 # Affectez et annulez l’affectation des bundles de création à un nœud final d’une expérience
@@ -46,7 +46,7 @@ Pendant que vous [créez](experience-create-targeting.md#ai-editor) ou [modifiez
 
    * Pour un nœud avec des lots existants, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]** sur son nœud feuille de création.
 
-1. Dans l’onglet **[!UICONTROL Assign Bundles]** , cochez la case en regard de chaque lot à affecter, puis décochez la case en regard de chaque lot à annuler l’affectation.
+1. Dans l’onglet **[!UICONTROL Assign Bundles]**, cochez la case en regard de chaque lot à affecter, puis décochez la case en regard de chaque lot à annuler.
 
    Seuls les lots du type approprié pour l’expérience (standard ou dynamique) sont répertoriés.
 
@@ -56,17 +56,17 @@ Pendant que vous [créez](experience-create-targeting.md#ai-editor) ou [modifiez
 
 1. (Facultatif) [Personnaliser les URL de tracking](experience-tracking-urls-targeting.md#ai-editor).
 
-1. [Enregistrez l’expérience](#save) à partir de l’en-tête de l’arborescence pour conserver vos modifications.
+1. [Enregistrez l’expérience](#save) depuis l’en-tête de l’arborescence pour conserver vos modifications.
 
 ## Utilisation de l’éditeur manuel {#manual-editor}
 
-[Ouvrez l’éditeur manuel](experience-edit-targeting.md#experience-open) avant de suivre ces étapes.
+[Ouvrez l&#39;éditeur manuel](experience-edit-targeting.md#experience-open) avant de suivre ces étapes.
 
 1. Effectuez l’une des opérations suivantes :
 
    * (Nœuds finaux sans contenu publicitaire) Sous le nœud , cliquez sur **[!UICONTROL Assign Bundles]**.
 
-   * (Nœuds avec contenu créatif existant) Placez le curseur sur la zone du lot de contenu créatif sous le nœud cible, puis cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]**.
+   * (Nœuds avec contenu créatif existant) Placez le curseur sur la zone du lot de contenu créatif sous le nœud cible et cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]**.
 
 1. Cochez la case en regard de chaque lot à affecter au nœud cible, puis décochez la case en regard de chaque lot à annuler.
 
@@ -74,7 +74,7 @@ Pendant que vous [créez](experience-create-targeting.md#ai-editor) ou [modifiez
 
 1. Cliquez sur **[!UICONTROL Save]**.
 
-1. (Facultatif) [Personnalisez l’optimisation créative et la planification](experience-optimization-scheduling-targeting.md) pour les lots affectés.
+1. (Facultatif) [Personnalisez l’optimisation et la planification de la création](experience-optimization-scheduling-targeting.md) pour les lots affectés.
 
 1. (Facultatif) [Personnalisez les URL de tracking pour les contenus publicitaires des lots attribués](experience-tracking-urls-targeting.md).
 
@@ -86,12 +86,13 @@ Les étapes suivantes s’appliquent aux deux éditeurs. L’enregistrement de l
 
 >[!MORELIKETHIS]
 >
->* [Ajoutez un nœud cible au niveau final](experience-target-node-add-final.md)
->* [Insérez un nœud cible entre les nœuds](experience-target-node-add-inner.md)
+>* [Enregistrer et affecter des publicités générées à partir de recommendations](experience-performance-based-recommendations.md#save-targeted)
+>* [Ajouter un nœud cible au niveau final](experience-target-node-add-final.md)
+>* [Insérer un nœud cible entre les nœuds](experience-target-node-add-inner.md)
 >* [Ajouter un nœud cible frère entre les nœuds](experience-target-node-add-sibling.md)
->* [Copiez les nœuds enfants et les contenus publicitaires dans un autre nœud au même niveau](experience-target-node-copy.md)
->* [Création d’une expérience avec le ciblage d’arborescence de décision](experience-create-targeting.md)
+>* [Copiez les nœuds enfants et les contenus publicitaires sur un autre nœud au même niveau](experience-target-node-copy.md)
+>* [Créer une expérience avec le ciblage d’arborescence de décision](experience-create-targeting.md)
 >* [Modifier une expérience avec le ciblage d’arborescence de décision](experience-edit-targeting.md)
 >* [Paramètres d’expérience ciblés](experience-settings-targeting.md)
 >* [Exporter et implémenter une balise d’expérience publicitaire pour une expérience en direct](experience-tag-export.md)
->* [Afficher le journal des modifications d’une expérience](/help/creative/experiences/experience-view-change-log.md)
+>* [Afficher le journal des modifications pour une expérience](/help/creative/experiences/experience-view-change-log.md)
