@@ -3,9 +3,9 @@ role: User
 user-guide-title: Guide d’Advertising Creative
 user-guide-description: Découvrez les principaux paramètres, fonctionnalités, tâches et autres ressources nécessaires à l’utilisation d’Advertising Creative.
 breadcrumb-title: Guide créatif
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: 90e7dc2014ec938f64e120c31ab8467ce30b3ff7
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '446'
 ht-degree: 4%
 ---
 
@@ -51,6 +51,7 @@ ht-degree: 4%
     + [Gestion des offres groupées de création](/help/creative/creative-libraries/bundle-manage.md)
 + Ajouter des expériences {#creative-experiences}
   + [À propos des expériences dans Advertising Creative](/help/creative/experiences/experience-about.md)
+  + [Recommandations basées sur les performances pour les publicités standard](/help/creative/experiences/experience-performance-based-recommendations.md)
   + Expériences avec le ciblage {#experience-targeted}
     + [Disposition de l’arborescence de décision](/help/creative/experiences/experience-decision-tree.md)
     + [Créer une expérience avec le ciblage](/help/creative/experiences/experience-create-targeting.md)
@@ -81,7 +82,7 @@ ht-degree: 4%
   + [Personnalisation des options de transcodage d’une balise d’expérience et de vidéo](/help/creative/experiences/experience-tag-video-transcoding.md)
   + [Exporter et implémenter une balise d’expérience publicitaire pour une expérience en direct](/help/creative/experiences/experience-tag-export.md)
   + [Partage d’une URL de démonstration pour une expérience](/help/creative/experiences/experience-share-demo-url.md)
-  + [Télécharger des données à partir de la vue [!UICONTROL Experiences]](/help/creative/experiences/experience-download-view.md)
+  + [Télécharger les données à partir de la vue [!UICONTROL Experiences]](/help/creative/experiences/experience-download-view.md)
   + [Renommer une balise publicitaire](/help/creative/experiences/experience-tag-rename.md)
   + [Affichage du journal des modifications d’une expérience](/help/creative/experiences/experience-view-change-log.md)
   + [Suppression d’une expérience](/help/creative/experiences/experience-delete.md)
@@ -96,7 +97,7 @@ ht-degree: 4%
 + Rapports de performance {#reports}
   + [Rapports de performances au niveau de l’expérience](/help/creative/experiences/experience-performance-details.md)
   + [Affichage des alertes](/help/creative/reports/alerts-view.md)
-  + [ Rapports personnalisés ]{#custom-reports}
+  + [Rapports personnalisés]{#custom-reports}
     + [À propos des rapports personnalisés](/help/creative/reports/reports-about.md)
     + [Gestion des rapports personnalisés](/help/creative/reports/report-manage.md)
 + [Reciblage des pixels](/help/creative/pixels/retargeting-pixel-manage.md)

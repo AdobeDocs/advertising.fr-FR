@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1251'
 ht-degree: 0%
 ---
 # Personnaliser l’optimisation créative et la planification d’une expérience avec le ciblage de l’arborescence de décision
@@ -36,11 +36,11 @@ Par défaut, une expérience optimise la rotation créative pour le taux de clic
 >
 >Ces fonctionnalités ne sont pas disponibles pour les nœuds qui utilisent les contenus publicitaires par défaut au lieu des contenus publicitaires attribués.
 
-Vous pouvez configurer ces paramètres directement dans la zone de travail de l’éditeur piloté par l’IA (Beta) ou dans l’éditeur manuel. Dans l’un ou l’autre des éditeurs, l’enregistrement de la boîte de dialogue met à jour l’arborescence de travail. Vous devez également [enregistrer l’expérience](#save) à partir de l’en-tête de l’arborescence.
+Vous pouvez configurer ces paramètres directement dans la zone de travail de l’éditeur piloté par l’IA (Beta) ou dans l’éditeur manuel. Dans l’un ou l’autre des éditeurs, l’enregistrement de la boîte de dialogue de lot met à jour l’arborescence ; vous devez également [enregistrer l’expérience](#save) à partir de l’en-tête de l’arborescence.
 
 ## Paramètres de rotation {#rotation-settings}
 
-* **[!UICONTROL Weighted]:** affiche les variantes d’annonces publicitaires dans les lots de contenu créatif associés en fonction des poids relatifs.
+* **[!UICONTROL Weighted]:** affiche les variantes d’annonces publicitaires dans les lots de création associés en fonction des poids relatifs.
 
 * **[!UICONTROL Algorithmic]:** affiche plus souvent les variantes d’annonce publicitaire les plus efficaces, en fonction d’un objectif d’optimisation spécifié, tel que le taux de clic publicitaire ou un objectif personnalisé Advertising DSP.
 
@@ -54,21 +54,21 @@ Lorsque la planification des créations est désactivée, les paramètres d’op
 
 ### Utilisation de l’éditeur piloté par l’IA (Beta) {#without-scheduling-ai}
 
-1. Pendant que vous [créez](experience-create-targeting.md#ai-editor) ou [modifiez](experience-edit-targeting.md#ai-editor) l’expérience, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]** dans le nœud de page de création.
+1. Pendant que vous [créez](experience-create-targeting.md#ai-editor) ou [modifiez](experience-edit-targeting.md#ai-editor) l’expérience, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]** sur le nœud feuille de création.
 
-   Pour un dernier nœud sans lots, cliquez d’abord sur **[!UICONTROL Assign Bundles]** et [affectez les lots](experience-assign-creative-bundles.md#ai-editor).
+   Pour un dernier nœud sans lots, cliquez d’abord sur **[!UICONTROL Assign Bundles]** et [attribuez les lots](experience-assign-creative-bundles.md#ai-editor).
 
-1. Ouvrez l’onglet **[!UICONTROL Creative optimisation]** .
+1. Ouvrez l’onglet **[!UICONTROL Creative optimisation]**.
 
-1. Désactivez **[!UICONTROL Schedule]**.
+1. Désactiver **[!UICONTROL Schedule]**.
 
-1. Sélectionnez le type de rotation de contenu créatif et configurez ses paramètres :
+1. Select le type de rotation de contenu créatif et configurez ses paramètres :
 
-   * **[!UICONTROL Weighted]:** permet de saisir le poids relatif de chaque ligne de lot. Les poids doivent totaliser 100. Pour répartir équitablement les poids, cliquez sur **[!UICONTROL Apply equal weight]**.
+   * **[!UICONTROL Weighted]:** Saisissez le poids relatif de chaque ligne de lot. Les poids doivent totaliser 100. Pour répartir équitablement les poids, cliquez sur **[!UICONTROL Apply equal weight]**.
 
-   * **[!UICONTROL Algorithmic]:** sélectionnez une option de **[!UICONTROL Optimization goals]**. Si vous choisissez un objectif personnalisé, sélectionnez l’objectif personnalisé [Advertising DSP existant](/help/dsp/optimization/custom-goal.md) dans **[!UICONTROL Custom objective]**.
+   * **[!UICONTROL Algorithmic]:** Select une option **[!UICONTROL Optimization goals]**. Si vous choisissez un objectif personnalisé, sélectionnez l’[objectif personnalisé Advertising DSP](/help/dsp/optimization/custom-goal.md) existant dans **[!UICONTROL Custom objective]**.
 
-   * **[!UICONTROL Sequence]:** faites glisser les lots dans l’ordre souhaité, puis saisissez le nombre d’impressions pour chaque séquence. Activez **[!UICONTROL Keep in loop]** pour répéter la séquence ou laissez-la désactivée pour définir les impressions du dernier lot sur **[!UICONTROL Infinite]**.
+   * **[!UICONTROL Sequence]:** Faites glisser les lots dans l’ordre souhaité, puis saisissez le nombre d’impressions pour chaque séquence. Activez **[!UICONTROL Keep in loop]** pour répéter la séquence ou laissez-la désactivée pour définir les impressions du dernier lot sur **[!UICONTROL Infinite]**.
 
 1. Cliquez sur **[!UICONTROL Save]** dans la boîte de dialogue.
 
@@ -76,7 +76,7 @@ Lorsque la planification des créations est désactivée, les paramètres d’op
 
 ### Utilisation de l’éditeur manuel {#without-scheduling-manual}
 
-[Ouvrez l’éditeur manuel](experience-edit-targeting.md#experience-open) avant de suivre ces étapes.
+[Ouvrez l&#39;éditeur manuel](experience-edit-targeting.md#experience-open) avant de suivre ces étapes.
 
 1. Pendant que vous [créez](experience-create-targeting.md) ou [modifiez](experience-edit-targeting.md) l’expérience, ouvrez les paramètres d’optimisation créative :
 
@@ -84,17 +84,17 @@ Lorsque la planification des créations est désactivée, les paramètres d’op
 
       * Pour les lots existants, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]**.
 
-      * Pour créer des lots, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Assign Bundles]** et [attribuez les lots](experience-assign-creative-bundles.md).
+      * Pour les nouveaux lots, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Assign Bundles]** et [attribuez les lots](experience-assign-creative-bundles.md).
 
-   1. Cliquez sur l’onglet **[!UICONTROL Creative Optimization]** .
+   1. Cliquez sur l’onglet **[!UICONTROL Creative Optimization]**.
 
-1. Désactivez **[!UICONTROL Schedule]**.
+1. Désactiver **[!UICONTROL Schedule]**.
 
-1. Sélectionnez le type de rotation de contenu créatif pour les variantes d’annonces dans les lots associés :
+1. Select le type de rotation de contenu créatif pour les variantes d’annonce publicitaire dans les lots associés :
 
-   * *[!UICONTROL Weighted]:* Permet d’entrer le poids de chaque lot en pourcentage. Pour appliquer des poids égaux à tous les lots associés, cliquez sur (![Appliquer un poids égal](/help/creative/assets/apply-equal-weight.png "Appliquer un poids égal")). Le poids de tous les lots sélectionnés doit être égal à 100.
+   * *[!UICONTROL Weighted]:* Saisissez le poids de chaque lot en pourcentage. Pour appliquer un poids égal à tous les lots associés, cliquez sur (![Appliquer un poids égal](/help/creative/assets/apply-equal-weight.png "Appliquer un poids égal")). Le poids de tous les lots sélectionnés doit être égal à 100.
 
-   * *[!UICONTROL Algorithmic]:* pour le **[!UICONTROL Optimization Goal]**, sélectionnez *[!UICONTROL Click Through Rate]*, (expériences publicitaires vidéo standard) *[!UICONTROL Completion Rate]* ou *[!UICONTROL Custom Objective]*. Si vous sélectionnez *[!UICONTROL Custom Objective]*, sélectionnez un objectif personnalisé Advertising DSP [existant](/help/dsp/optimization/custom-goal.md).
+   * *[!UICONTROL Algorithmic]:* pour **[!UICONTROL Optimization Goal]**, sélectionnez *[!UICONTROL Click Through Rate]*, (expériences publicitaires vidéo standard) *[!UICONTROL Completion Rate]* ou *[!UICONTROL Custom Objective]*. Si vous sélectionnez *[!UICONTROL Custom Objective]*, sélectionnez un [objectif personnalisé Advertising DSP existant](/help/dsp/optimization/custom-goal.md).
 
    * *[!UICONTROL Sequencing]:*
 
@@ -114,13 +114,13 @@ Lorsque vous utilisez la planification, vous devez planifier les lots pendant to
 
 ### Utilisation de l’éditeur piloté par l’IA (Beta) {#with-scheduling-ai}
 
-1. Pendant que vous [créez](experience-create-targeting.md#ai-editor) ou [modifiez](experience-edit-targeting.md#ai-editor) l’expérience, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]** dans le nœud de page de création.
+1. Pendant que vous [créez](experience-create-targeting.md#ai-editor) ou [modifiez](experience-edit-targeting.md#ai-editor) l’expérience, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]** sur le nœud feuille de création.
 
-   Pour un dernier nœud sans lots, cliquez d’abord sur **[!UICONTROL Assign Bundles]** et [affectez les lots](experience-assign-creative-bundles.md#ai-editor).
+   Pour un dernier nœud sans lots, cliquez d’abord sur **[!UICONTROL Assign Bundles]** et [attribuez les lots](experience-assign-creative-bundles.md#ai-editor).
 
 1. Ouvrez l’onglet **[!UICONTROL Creative optimisation]** et activez **[!UICONTROL Schedule]**.
 
-1. Sélectionnez la **[!UICONTROL Timezone]** du planning.
+1. Select le **[!UICONTROL Timezone]** pour le planning.
 
 1. Pour le premier planning :
 
@@ -128,13 +128,13 @@ Lorsque vous utilisez la planification, vous devez planifier les lots pendant to
 
    1. Spécifiez les dates et heures de début et de fin.
 
-   1. Sélectionnez le type de rotation de contenu créatif et configurez ses paramètres :
+   1. Select le type de rotation de contenu créatif et configurez ses paramètres :
 
-      * **[!UICONTROL Weighted]:** Permet d&#39;entrer le poids relatif de chaque ligne de lot dans le planning. Les poids doivent totaliser 100. Pour répartir équitablement les poids, cliquez sur **[!UICONTROL Apply equal weight]**.
+      * **[!UICONTROL Weighted]:** Saisissez le poids relatif de chaque ligne du lot dans le planning. Les poids doivent totaliser 100. Pour répartir équitablement les poids, cliquez sur **[!UICONTROL Apply equal weight]**.
 
-      * **[!UICONTROL Algorithmic]:** sélectionnez une option de **[!UICONTROL Optimization goals]**. Si vous choisissez un objectif personnalisé, sélectionnez l’objectif personnalisé [Advertising DSP existant](/help/dsp/optimization/custom-goal.md) dans **[!UICONTROL Custom objective]**.
+      * **[!UICONTROL Algorithmic]:** Select une option **[!UICONTROL Optimization goals]**. Si vous choisissez un objectif personnalisé, sélectionnez l’[objectif personnalisé Advertising DSP](/help/dsp/optimization/custom-goal.md) existant dans **[!UICONTROL Custom objective]**.
 
-      * **[!UICONTROL Sequence]:** faites glisser les lots dans l’ordre souhaité, puis saisissez le nombre d’impressions pour chaque séquence. Activez **[!UICONTROL Keep in loop]** pour répéter la séquence ou laissez-la désactivée pour définir les impressions du dernier lot sur **[!UICONTROL Infinite]**.
+      * **[!UICONTROL Sequence]:** Faites glisser les lots dans l’ordre souhaité, puis saisissez le nombre d’impressions pour chaque séquence. Activez **[!UICONTROL Keep in loop]** pour répéter la séquence ou laissez-la désactivée pour définir les impressions du dernier lot sur **[!UICONTROL Infinite]**.
 
 1. Pour chaque planification supplémentaire, cliquez sur **[!UICONTROL + Add Schedule]**, sélectionnez sa carte de planification, puis configurez ses lots, ses dates et heures, ainsi que ses paramètres de rotation.
 
@@ -146,7 +146,7 @@ Lorsque vous utilisez la planification, vous devez planifier les lots pendant to
 
 ### Utilisation de l’éditeur manuel {#with-scheduling-manual}
 
-[Ouvrez l’éditeur manuel](experience-edit-targeting.md#experience-open) avant de suivre ces étapes.
+[Ouvrez l&#39;éditeur manuel](experience-edit-targeting.md#experience-open) avant de suivre ces étapes.
 
 1. Pendant que vous [créez](experience-create-targeting.md) ou [modifiez](experience-edit-targeting.md) l’expérience, ouvrez les paramètres d’optimisation créative :
 
@@ -154,11 +154,11 @@ Lorsque vous utilisez la planification, vous devez planifier les lots pendant to
 
       * Pour les lots existants, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]**.
 
-      * Pour créer des lots, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Assign Bundles]** et [attribuez les lots](experience-assign-creative-bundles.md).
+      * Pour les nouveaux lots, cliquez sur **[!UICONTROL ...]** > **[!UICONTROL Assign Bundles]** et [attribuez les lots](experience-assign-creative-bundles.md).
 
-   1. Cliquez sur l’onglet **[!UICONTROL Creative Optimization]** .
+   1. Cliquez sur l’onglet **[!UICONTROL Creative Optimization]**.
 
-1. Activez **[!UICONTROL Schedule]**.
+1. Activer **[!UICONTROL Schedule]**.
 
 1. Pour le premier planning :
 
@@ -166,11 +166,11 @@ Lorsque vous utilisez la planification, vous devez planifier les lots pendant to
 
    1. Spécifiez la date et l’heure de début, ainsi que la date et l’heure de fin du planning.
 
-   1. Sélectionnez le type de rotation de contenu créatif :
+   1. Select le type de rotation créative :
 
-      * *[!UICONTROL Weighted]:* Permet d’entrer le poids de chaque lot en pourcentage. Pour appliquer des poids égaux à tous les lots de la planification, cliquez sur (![Appliquer un poids égal](/help/creative/assets/apply-equal-weight.png "Appliquer un poids égal")). Le poids de tous les lots sélectionnés doit être égal à 100.
+      * *[!UICONTROL Weighted]:* Saisissez le poids de chaque lot en pourcentage. Pour appliquer un poids égal à tous les lots du planning, cliquez sur (![Appliquer un poids égal](/help/creative/assets/apply-equal-weight.png "Appliquer un poids égal")). Le poids de tous les lots sélectionnés doit être égal à 100.
 
-      * *[!UICONTROL Algorithmic]:* pour le **[!UICONTROL Optimization Goal]**, sélectionnez *[!UICONTROL Click Through Rate]*, (expériences publicitaires vidéo standard) *[!UICONTROL Completion Rate]* ou *[!UICONTROL Custom Objective]*. Si vous sélectionnez *[!UICONTROL Custom Objective]*, sélectionnez un objectif personnalisé Advertising DSP [existant](/help/dsp/optimization/custom-goal.md).
+      * *[!UICONTROL Algorithmic]:* pour **[!UICONTROL Optimization Goal]**, sélectionnez *[!UICONTROL Click Through Rate]*, (expériences publicitaires vidéo standard) *[!UICONTROL Completion Rate]* ou *[!UICONTROL Custom Objective]*. Si vous sélectionnez *[!UICONTROL Custom Objective]*, sélectionnez un [objectif personnalisé Advertising DSP existant](/help/dsp/optimization/custom-goal.md).
 
       * *[!UICONTROL Sequencing]:*
 
@@ -188,11 +188,11 @@ Lorsque vous utilisez la planification, vous devez planifier les lots pendant to
 
    1. Spécifiez les dates de début et de fin du planning.
 
-   1. Sélectionnez le type de rotation de contenu créatif :
+   1. Select le type de rotation créative :
 
-      * *[!UICONTROL Weighted]:* Permet d’entrer le poids de chaque lot en pourcentage. Le poids de tous les lots sélectionnés doit être égal à 100.
+      * *[!UICONTROL Weighted]:* Saisissez le poids de chaque lot en pourcentage. Le poids de tous les lots sélectionnés doit être égal à 100.
 
-      * *[!UICONTROL Algorithmic]:* Pour le **[!UICONTROL Optimization Goal]**, sélectionnez *[!UICONTROL Click Through Rate]* ou *[!UICONTROL Custom Objective]*. Si vous sélectionnez *[!UICONTROL Custom Objective]*, sélectionnez un objectif personnalisé Advertising DSP [existant](/help/dsp/optimization/custom-goal.md).
+      * *[!UICONTROL Algorithmic]:* Pour le **[!UICONTROL Optimization Goal]**, sélectionnez *[!UICONTROL Click Through Rate]* ou *[!UICONTROL Custom Objective]*. Si vous sélectionnez *[!UICONTROL Custom Objective]*, sélectionnez un [objectif personnalisé Advertising DSP existant](/help/dsp/optimization/custom-goal.md).
 
       * *[!UICONTROL Sequencing]:*
 
@@ -212,6 +212,7 @@ Les étapes suivantes s’appliquent aux deux éditeurs.
 
 >[!MORELIKETHIS]
 >
+>* [Enregistrer et affecter des publicités générées à partir de recommendations](experience-performance-based-recommendations.md#save-targeted)
 >* [Affectez et annulez l’affectation des lots de contenu créatif à un nœud final d’une expérience](/help/creative/experiences/experience-assign-creative-bundles.md)
->* [Personnaliser les URL de tracking pour les créatifs](/help/creative/experiences/experience-tracking-urls-targeting.md)
->* [Afficher le journal des modifications d’une expérience](/help/creative/experiences/experience-view-change-log.md)
+>* [Personnaliser les URL de tracking pour les contenus publicitaires](/help/creative/experiences/experience-tracking-urls-targeting.md)
+>* [Afficher le journal des modifications pour une expérience](/help/creative/experiences/experience-view-change-log.md)
