@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: aadb992d932eb9229dc4f8bc6974413a4dfa8ff2
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 0%
@@ -67,7 +67,7 @@ Vous pouvez inclure l’un des éléments suivants dans vos objectifs :
 
 * [Mesures suivies par l’annonceur à partir des fichiers de flux de conversion](/help/search-social-commerce/tracking/conversion-tracking-about.md).<!-- Search only, or might DSP-only clients also have these? -->
 
-* (Annonceurs avec [!DNL Adobe Analytics for Advertising]) [Mesures de conversion et d’engagement du site synchronisées à partir d’Adobe Analytics](/help/integrations/analytics/overview.md).
+* (Annonceurs avec [!DNL Adobe Analytics for Advertising]) [Mesures de conversion et d’engagement du site synchronisées à partir d’Adobe Analytics](/help/integrations/analytics/analytics-data-in-advertising.md).
 
   Dans Search, Social et Commerce, les [mesures d’engagement du site](/help/integrations/analytics/analytics-data-in-advertising.md) suivantes sont automatiquement prises en compte dans les algorithmes d’offres du portefeuille : `timespent_secs_1stvisit`, `timespent_secs_total`, `pageviews_1stvisit`, `pageviews_total` et `bounces`.
 
