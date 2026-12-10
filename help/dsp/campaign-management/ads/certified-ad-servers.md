@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 424bac9295474bd7b7ce34e5fa7b644b96902c60
 workflow-type: tm+mt
-source-wordcount: '362'
+source-wordcount: '364'
 ht-degree: 0%
 ---
 # Partenaires certifiés et au service des publicités
@@ -34,11 +34,11 @@ ht-degree: 0%
 | [!DNL Adform] | X | X | | X | |
 | [!DNL ADITION Technologies] | | X | | | |
 | [!DNL ADman Media] | X | | | | |
-| [!DNL Adobe Advertising Creative] | | | | | |
+| [!DNL Adobe Advertising Creative] | X |  | | X | |
 | [!DNL ADventori] | | X | | | |
 | [!DNL Artsai] | | X | | X | |
 | [!DNL Atlas] | | | | X | |
-| [!DNL Big Ads] | | | X | | Cube (Bureau), Cube (Mobile), Cartes (Bureau), Big Reveal (Bureau), Cine-Cube (Bureau), Cinématique (Bureau). Configurez tous ces types d’annonces dans DSP en 300 x 250. Certifié uniquement via [!DNL Magnite DV+]. |
+| [!DNL Big Ads] | | | X | | Cube (Bureau), Cube (Mobile), Cartes (Bureau), Big Reveal (Bureau), Cine-Cube (Bureau), Cinématique (Bureau). Configurez tous ces types d’annonces dans DSP en 300 x 250. Certification uniquement via [!DNL Magnite DV+]. |
 | [!DNL Bonzai] | | | X | | |
 | [!DNL Contobox] | | | X | | |
 | [!DNL Conversant] | | X | | | |
@@ -57,7 +57,7 @@ ht-degree: 0%
 | [!DNL Innovid] | X | X | | X | |
 | [!DNL Inskin] | | | X | | Les habillages à fort impact (y compris les annonces conversationnelles Cavai) doivent être diffusés à partir d&#39;un identifiant d&#39;offre d&#39;affichage de 180 x 150 sur le réseau d&#39;inventaire Inskin. |
 | [!DNL Jivox] | | X | | | |
-| [!DNL Kargo] | | X | | X | 320x50 Anchor, BYOC, Hover, Breakout, Breakaway, Runway et Sidekick ; 300x250 Outstream, HighRise ; Standard Desktop Display (certains ID de plug-in d’annonce ne sont pas requis) ; Video Anchor (VAST uniquement) ; CTV via [!DNL Pubmatic]</br></br>Contactez l’équipe de votre compte Adobe pour obtenir de l’aide sur la configuration des unités d’annonce. |
+| [!DNL Kargo] | | X | | X | 320x50 Anchor, BYOC, Hover, Breakout, Breakaway, Runway et Sidekick ; 300x250 Outstream, HighRise ; Affichage de bureau standard (les ID de plug-in d’annonce spécifiques ne sont pas requis) ; Ancre vidéo (VAST uniquement) ; CTV via [!DNL Pubmatic]</br></br>Contactez l’équipe de votre compte Adobe pour obtenir de l’aide sur la configuration des unités d’annonce. |
 | [!DNL Linkstorm] | | | X | | |
 | [!DNL mCanvas] | | | X | | |
 | [!DNL Medialets] | | X | | | |
@@ -70,15 +70,15 @@ ht-degree: 0%
 | [!DNL Seedtag] | | X | X | | |
 | [!DNL SeenThis] | | X | | | La certification de l’affichage comprend des balises vidéo dans la bannière |
 | [!DNL Sharethrough] | | | | | CTV, Native et Outstream uniquement |
-| [!DNL Sizmek] | X | X | | X | OLV et CTV </br></br> pour que les balises s’affichent dans l’interface utilisateur, encapsulez la balise avec `<a>` balises (au début et à la fin). Voir l’exemple de balise ci-dessous :</br></br>`<a><script src="https://bs.serving-sys.com/Serving/adServer.bs?c=28&cn=display&pli=1074570064&w=900&h=550&ord=[timestamp]&ifrm=-1&z=0"></script> <noscript> <a href="https://bs.serving-sys.com/Serving/adServer.bs?cn=brd&pli=1074570064&Page=&Pos=-602368150" target="_blank"> <img src="https://bs.serving-sys.com/Serving/adServer.bs?c=8&cn=display&pli=1074570064&Page=&Pos=-602368150" border=0 width=900 height=550></a> </noscript><a>` |
+| [!DNL Sizmek] | X | X | | X | OLV et CTV</br></br>Pour que les balises s’affichent dans l’interface utilisateur, encapsulez la balise avec `<a>` balises (au début et à la fin). Voir l&#39;exemple de balise ci-dessous : </br></br>`<a><script src="https://bs.serving-sys.com/Serving/adServer.bs?c=28&cn=display&pli=1074570064&w=900&h=550&ord=[timestamp]&ifrm=-1&z=0"></script> <noscript> <a href="https://bs.serving-sys.com/Serving/adServer.bs?cn=brd&pli=1074570064&Page=&Pos=-602368150" target="_blank"> <img src="https://bs.serving-sys.com/Serving/adServer.bs?c=8&cn=display&pli=1074570064&Page=&Pos=-602368150" border=0 width=900 height=550></a> </noscript><a>` |
 | [!DNL Spaceback] | | X | | | |
 | [!DNL Spirable] | | X | | | |
 | [!DNL SUBLIME] | | | X | | |
 | [!DNL SundaySky] | | | | X | |
 | [!DNL Teads] | | X | | | Inclut l’affichage natif. Aucune prise en charge n&#39;est disponible pour VPAID sur l&#39;inventaire Outstream. |
 | [!DNL Trueffect] | | X | | | |
-| [!DNL Undertone] | | | X | | Unité d’annonce personnalisée Page Grabber chargée en 180 x 150 dans </br></br>Lorsque Index Exchange passe une enchère de 180 x 150 et que DSP enchérit sur l’enchère et donne une impression, le contenu créatif se développe pour devenir une annonce publicitaire pleine page.</br></br>Initialement certifié pour les unités publicitaires Page Grabber, Expandable Adhésion et Screen Shift. Il doit être recertifié, avec des étapes marquées pour les processus. |
-| [!DNL Vox] | | | X | | [!DNL Athena] des annonces publicitaires |
+| [!DNL Undertone] | | | X | | Unité d&#39;annonce personnalisée Page Grabber chargée en 180x150 dans DSP</br></br>Lorsque Index Exchange passe une enchère de 180x150 et que DSP enchérit sur l&#39;enchère et donne une impression, le contenu créatif se développe pour devenir une annonce d&#39;affichage pleine page.</br></br>Initialement certifié pour les unités publicitaires Page Grabber, Expandable Adhésion et Screen Shift. Il doit être recertifié, avec des étapes marquées pour les processus. |
+| [!DNL Vox] | | | X | | [!DNL Athena] annonces publicitaires |
 | [!DNL Wunderkind] | | X | | | |
 
 {style="table-layout:auto"}
