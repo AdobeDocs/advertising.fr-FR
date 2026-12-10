@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '3961'
 ht-degree: 0%
 ---
 # Questions fréquentes sur les rapports personnalisés
@@ -73,7 +73,7 @@ Lorsque la ligne inclut des données pour les campagnes de recherche activées p
 +++
 
 +++En raison des changements saisonniers ou du marché, mes rapports présentent des données atypiques. Cela affecte-t-il les enchères une fois que les conditions changent ?
-La fonctionnalité d’optimisation crée quotidiennement ses modèles de chiffre d’affaires pour chaque unité de soumission afin de s’assurer qu’elle identifie les tendances et qu’elle y répond immédiatement. Les modèles incorporent également des données historiques à long terme pour aider à prédire la performance saisonnière. Le paramètre de demi-vie du modèle de chiffre d’affaires du portefeuille<!-- add link to glossary? --> détermine également la pondération des données de chiffre d’affaires récentes. La bonne pratique consiste à réduire la demi-vie pendant une période de performances atypiques, mais à l’augmenter après ajustement du modèle de chiffre d’affaires. Si vous avez des questions sur la nécessité d’ajuster la demi-vie, contactez l’équipe chargée de votre compte Adobe.
+La fonctionnalité d’optimisation crée quotidiennement ses modèles de chiffre d’affaires pour chaque unité de soumission afin de s’assurer qu’elle identifie les tendances et qu’elle y répond immédiatement. Les modèles incorporent également des données historiques à long terme pour aider à prédire la performance saisonnière. Le paramètre de la [demi-vie du modèle de chiffre d’affaires](/help/search-social-commerce/glossary.md#q-r) du portefeuille détermine également la pondération des données de chiffre d’affaires récentes. La bonne pratique consiste à réduire la demi-vie pendant une période de performances atypiques, mais à l’augmenter après ajustement du modèle de chiffre d’affaires. Si vous avez des questions sur la nécessité d’ajuster la demi-vie, contactez l’équipe chargée de votre compte Adobe.
 
 Si vous ne souhaitez pas que les données de la période affectent les enchères futures, vous pouvez choisir d&#39;exclure ces dates du modèle. Contactez l’équipe chargée de votre compte Adobe pour exclure les dates.
 +++
@@ -140,7 +140,7 @@ Vous pouvez voir des valeurs décimales dans les cas suivants :
 Vous trouverez ci-dessous les raisons courantes du manque de données de clics.
 
 | Cause | Détection/Analyse | Résolution |
-|---|---|---|
+| --- | --- | --- |
 | Échec du processus de récupération des données de clic du compte publicitaire. | Il n’existe aucun moyen systématique de détecter ce problème, mais vous remarquerez peut-être qu’une campagne n’affiche aucune information sur les coûts ou les clics, même si le compte publicitaire a dépensé de l’argent. | Contactez l’équipe chargée de votre compte Adobe.<br><br>Si les données sont manquantes depuis plus de 24 heures, excluez ces dates des prévisions de coûts jusqu’à ce que les données soient récupérées. Votre équipe de compte Adobe peut exclure les dates. |
 | Un problème de facturation entre l’annonceur et le réseau publicitaire empêche le compte publicitaire de dépenser. | Il n’existe aucun moyen systématique de détecter ce problème, mais vous remarquerez peut-être qu’une campagne n’affiche aucune information sur les coûts ou les clics. | Si vous savez qu’un compte publicitaire n’a pas pu dépenser en raison d’un problème de facturation, excluez ces dates des prévisions de coûts. Votre équipe de compte Adobe peut exclure les dates. |
 
@@ -188,7 +188,7 @@ Le rapport peut ne pas inclure les mesures de conversion pour lesquelles des con
 
 *Solution ou contournement possible :*
 
-1. Vérifiez que les colonnes correctes sont incluses dans les rapports ou les vues de données. Si les colonnes correctes ne sont pas disponibles, vous ou l’équipe de votre compte Adobe devez [rendre les mesures de conversion disponibles pour les rapports](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Vérifiez que les colonnes correctes sont incluses dans les rapports ou les vues de données. Si les colonnes correctes ne sont pas disponibles, vous ou l’équipe de votre compte Adobe devez [rendre les mesures de conversion disponibles pour les rapports](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Vérifiez que les balises de suivi de conversion correctes sont implémentées sur toutes les pages web applicables. Si nécessaire, demandez à l’équipe de votre compte Adobe de créer une transaction de test pour chaque balise de suivi de conversion applicable et de capturer les détails de la transaction, tels que le `transactionid` et les détails du cookie (tels que le `trackingid`, le `clickid`, etc.).
 
@@ -216,7 +216,7 @@ Le rapport peut ne pas inclure les mesures de conversion pour lesquelles des con
 
 *Solution ou contournement possible :*
 
-1. Vérifiez que les colonnes correctes sont incluses dans les rapports ou les vues de données. Si les colonnes correctes ne sont pas disponibles, vous ou l’équipe de votre compte Adobe devez [rendre les mesures de conversion disponibles pour les rapports](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Vérifiez que les colonnes correctes sont incluses dans les rapports ou les vues de données. Si les colonnes correctes ne sont pas disponibles, vous ou l’équipe de votre compte Adobe devez [rendre les mesures de conversion disponibles pour les rapports](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Exécutez [!UICONTROL Portfolio Report]. S’il est vide, exécutez [!UICONTROL Campaign Report] et [!UICONTROL Search Engine Report] pour voir si le chiffre d’affaires apparaît dans ces rapports. Si c’est le cas, les campagnes peuvent ne pas être affectées au portfolio approprié.
 
@@ -313,7 +313,7 @@ Consultez les causes possibles et les solutions pour les implémentations de pix
 +++
 
 +++Les données de chiffre d’affaires sont différentes des données d’Adobe Analytics
-Voir [https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=fr](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=fr).<!-- change link URL to relative link -->
+Voir « [Écarts de données attendus entre [!DNL Analytics] et Adobe Advertising](/help/integrations/analytics/data-variances.md) ».
 +++
 
 ## Rapports spécifiques
@@ -347,17 +347,17 @@ Lorsque vous générez les deux rapports par portfolio, les données sont diffé
 +++La sortie du rapport comprend un mélange de périodes.
 Vous pouvez voir différentes périodes si le flux agrège les données à l’aide d’un niveau d’agrégation de données autre que « [!UICONTROL Daily] ».
 
-Pour résoudre ce problème, mettez à jour le flux de la feuille de calcul pour inclure les données agrégées quotidiennement. Cette tâche comprend la mise à jour du modèle de rapport, la génération d&#39;un rapport à l&#39;aide du modèle, la création d&#39;un modèle [!DNL Microsoft Excel] personnalisé à l&#39;aide du rapport, puis la mise à jour des paramètres de flux pour inclure le nouveau modèle Excel. Pour plus d&#39;informations, voir « [Modifier les paramètres de flux de rapports de feuille de calcul](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md) ».
+Pour résoudre ce problème, mettez à jour le flux de la feuille de calcul pour inclure les données agrégées quotidiennement. Cette tâche comprend la mise à jour du modèle de rapport, la génération d&#39;un rapport à l&#39;aide du modèle, la création d&#39;un modèle [!DNL Microsoft Excel] personnalisé à l&#39;aide du rapport, puis la mise à jour des paramètres de flux pour inclure le nouveau modèle Excel. Pour plus d&#39;informations, voir « [Gérer les flux de rapports de feuilles de calcul](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md) ».
 +++
 
 +++Un flux de feuille de calcul génère une erreur interne.
 Cette erreur peut se produire si vous modifiez les colonnes du modèle de rapport mais que vous ne mettez pas à jour le modèle [!DNL Microsoft Excel] en conséquence.
 
-Pour résoudre ce problème, mettez à jour le flux de la feuille de calcul pour inclure les nouvelles colonnes. Cette tâche comprend la mise à jour du modèle de rapport, la génération d&#39;un rapport à l&#39;aide du modèle, la création d&#39;un modèle [!DNL Excel] personnalisé à l&#39;aide du rapport, puis la mise à jour des paramètres de flux pour inclure le nouveau modèle Excel. Pour plus d&#39;informations, voir « [Modifier les paramètres de flux de rapports de feuille de calcul](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md) ».
+Pour résoudre ce problème, mettez à jour le flux de la feuille de calcul pour inclure les nouvelles colonnes. Cette tâche comprend la mise à jour du modèle de rapport, la génération d&#39;un rapport à l&#39;aide du modèle, la création d&#39;un modèle [!DNL Excel] personnalisé à l&#39;aide du rapport, puis la mise à jour des paramètres de flux pour inclure le nouveau modèle Excel. Pour plus d&#39;informations, voir « [Gérer les flux de rapports de feuilles de calcul](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md) ».
 +++
 
 +++Lorsque j’essaie d’ouvrir un flux de feuille de calcul dans [!DNL Excel], [!DNL Excel] signale une erreur de « contenu illisible » et les données sont supprimées du contenu récupéré.
 Lorsque le modèle [!DNL Microsoft Excel] ne trie pas les données par date de début dans l&#39;ordre croissant, le flux de feuille de calcul peut inclure des lignes vides. En particulier, [!DNL Excel] signale l’erreur « Excel a trouvé du contenu illisible dans « *nom du rapport*>.xlsx ». Voulez-vous récupérer le contenu du classeur ? Si la source de ce classeur est fiable, cliquez sur Oui. » Si vous cliquez sur « Oui », le message suivant s’affiche : « Enregistrements supprimés : informations de cellule de la partie /xl/worksheets/sheet1.xml » et le flux de la feuille de calcul inclut des lignes vides.
 
-Pour résoudre le problème, modifiez le modèle [!DNL Excel] associé au flux pour trier les données par [!DNL Start date in Ascending (Oldest to Newest) order], puis chargez le modèle mis à jour via les paramètres de flux de la feuille de calcul. Pour plus d’informations, voir « [Modifier les flux de rapports de feuille de calcul](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md) ».
+Pour résoudre le problème, modifiez le modèle [!DNL Excel] associé au flux pour trier les données par [!DNL Start date in Ascending (Oldest to Newest) order], puis chargez le modèle mis à jour via les paramètres de flux de la feuille de calcul. Pour plus d&#39;informations, voir « [Gérer les flux de rapports de feuilles de calcul](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md) ».
 +++
