@@ -4,9 +4,9 @@ user-guide-title: Guide d’Advertising DSP
 user-guide-description: Découvrez les principales fonctionnalités, tâches, paramètres et autres ressources nécessaires pour gérer, optimiser et établir des rapports sur vos stratégies de publicité display à lʼaide dʼAdvertising DSP.
 breadcrumb-title: Guide DSP
 index: true
-source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1145'
 ht-degree: 3%
 ---
 
@@ -22,8 +22,8 @@ ht-degree: 3%
     + [Solutions sur plusieurs appareils](/help/dsp/introduction/features/cross-device-solutions.md)
   + [Financement du compte](/help/dsp/introduction/billing/account-funding.md)
   + [Devises prises en charge](/help/dsp/currency.md)
-  + [Prise en charge de la confidentialité des clients](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=fr)
-  + [Politiques et directives](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=fr)
+  + [Prise en charge de la confidentialité des clients](https://experienceleague.adobe.com/docs/advertising/privacy/home.html)
+  + [Politiques et directives](https://experienceleague.adobe.com/docs/advertising/privacy/home.html)
   + [Solutions de mesure avancées](/help/dsp/introduction/advanced-measurement-services.md)
 + Assistant AI dans Advertising DSP {#ai-assistant}
   + [À propos de l’assistant AI dans Advertising DSP](/help/dsp/ai-assistant/ai-assistant-about.md)
@@ -81,7 +81,7 @@ ht-degree: 3%
     + [Révision et modification des détails des annonces publicitaires à l’aide de feuilles d’envoi groupé](/help/dsp/campaign-management/ads/ad-qa.md)
     + [Modification d’une publicité](/help/dsp/campaign-management/ads/ad-edit.md)
     + [Dupliquer une publicité](/help/dsp/campaign-management/ads/ad-duplicate.md)
-    + [Joindre et supprimer des annonces des emplacements](https://experienceleague.adobe.com/docs/advertising/dsp/campaign-management/placements/ad-attach-to-placement.html?lang=fr)
+    + [Joindre et supprimer des annonces des emplacements](https://experienceleague.adobe.com/docs/advertising/dsp/campaign-management/placements/ad-attach-to-placement.html)
     + [Liste des emplacements associés à une publicité](/help/dsp/campaign-management/ads/ad-list-placements.md)
     + [Affichage d’un rapport détaillé pour une publicité](/help/dsp/campaign-management/ads/ad-view-report.md)
     + [Mettre en pause ou activer une publicité](/help/dsp/campaign-management/ads/ad-pause-activate.md)
@@ -164,7 +164,7 @@ ht-degree: 3%
   + [Utilisation de  [!DNL Roku Inventory]](/help/dsp/inventory/roku-inventory.md)
   + [Partenaires SSP](/help/dsp/inventory/ssp-partners.md)
   + [!DNL On Demand] inventaire {#on-demand}
-    + [À propos de l&#39;inventaire Premium  [!DNL On Demand] &#x200B;](/help/dsp/inventory/on-demand-inventory-about.md)
+    + [À propos de l&#39;inventaire Premium  [!DNL On Demand] ](/help/dsp/inventory/on-demand-inventory-about.md)
     + [!DNL On Demand] éditeurs d’inventaire premium disponibles {#publishers}
       + [[!DNL On Demand] éditeurs d’inventaire premium en Asie-Pacifique](/help/dsp/inventory/on-demand-inventory-publishers-apac.md)
       + [[!DNL On Demand] éditeurs d&#39;inventaire premium en Australie et en Nouvelle-Zélande](/help/dsp/inventory/on-demand-inventory-publishers-anz.md)
@@ -172,7 +172,7 @@ ht-degree: 3%
       + [[!DNL On Demand] éditeurs d&#39;inventaire premium en Amérique du Nord](/help/dsp/inventory/on-demand-inventory-publishers-na.md)
     + [Abonnez-vous et demandez l’accès à  [!DNL On Demand]  offres d’inventaire premium](/help/dsp/inventory/on-demand-inventory-subscribe.md)
     + [Demander à nouveau  [!DNL On Demand]  offres d&#39;inventaire premium](/help/dsp/inventory/on-demand-inventory-rerequest.md)
-    + [Affichez le statut de vos demandes d&#39;offres et de vos abonnements  [!DNL On Demand] &#x200B;](/help/dsp/inventory/on-demand-inventory-view-status.md)
+    + [Affichez le statut de vos demandes d&#39;offres et de vos abonnements  [!DNL On Demand] ](/help/dsp/inventory/on-demand-inventory-view-status.md)
   + Inventaire privé {#private-inventory}
     + [À propos de l&#39;inventaire privé](/help/dsp/inventory/private-inventory-about.md)
     + ID d’offres {#deal-ids}
@@ -216,6 +216,7 @@ ht-degree: 3%
   + [Paramètres des rapports personnalisés](/help/dsp/reports/report-settings.md)
   + [Colonnes de rapport disponibles](/help/dsp/reports/report-columns.md)
   + [Questions fréquentes sur les rapports personnalisés](/help/dsp/reports/faq-reports.md)
+  + [Utilisation de données de rapport personnalisées dans Google Data Studio](/help/dsp/reports/report-google-data-studio.md)
   + Destinations des rapports {#report-destinations}
     + [À propos des destinations de rapport](/help/dsp/reports/report-destinations/report-destination-about.md)
     + [Création d’une destination de rapport](/help/dsp/reports/report-destinations/report-destination-create.md)
@@ -248,9 +249,9 @@ ht-degree: 3%
   + Notifications {#notifications}
     + [À propos des abonnements aux alertes](/help/dsp/admin/alerts-about.md)
     + [Gestion des abonnements aux alertes](/help/dsp/admin/alerts-manage.md)
-+ [Intégrations à Adobe CX Enterprise](https://experienceleague.adobe.com/docs/advertising/integrations/home.html?lang=fr)
++ [Intégrations à Adobe CX Enterprise](https://experienceleague.adobe.com/docs/advertising/integrations/home.html)
 + [Obtenir de l’aide](/help/dsp/get-help.md)
-+ [Notes de mise à jour de Adobe CX Enterprise](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=fr)
++ [Notes de mise à jour de Adobe CX Enterprise](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html)
 
 
 <!--

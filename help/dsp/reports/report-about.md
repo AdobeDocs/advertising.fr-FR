@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Measurement
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: e5b13eece252d5f0a86d86e0449dd13483c3665f
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '1745'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 # À propos des rapports personnalisés
@@ -45,6 +45,7 @@ Vous pouvez générer des rapports une fois ou les planifier de manière quotidi
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
 * FTP SSL <!-- (in beta) -->
+* [!DNL Google Sheets]
 * SFTP
 
 >[!NOTE]
@@ -94,7 +95,7 @@ Vous pouvez générer des rapports une fois ou les planifier de manière quotidi
 
   * **[!UICONTROL Geo]** : utilisez ce modèle prérempli pour afficher les mesures clés par dimensions géographiques.
 
-  * **[!UICONTROL Household Conversions]:** Utilisez ce rapport pour afficher les conversions d’affichage publicitaire au niveau du foyer en fonction de l’adresse IP, plutôt qu’au niveau d’un appareil ou d’un cookie. Utilisez les informations pour mesurer et optimiser les performances des campagnes. Pour plus d’informations, voir « [FAQ sur les rapports personnalisés](/help/dsp/reports/faq-reports.md) ». Les données ne sont pas disponibles pour les emplacements qui ciblent des ID universels.
+  * **[!UICONTROL Household Conversions]:** Utilisez ce rapport pour afficher les conversions d’affichage publicitaire au niveau du foyer en fonction de l’adresse IP, plutôt qu’au niveau d’un appareil ou d’un cookie. Utilisez les informations pour mesurer et optimiser les performances des campagnes. Pour plus d’informations, voir « [FAQ sur les rapports personnalisés](/help/dsp/reports/faq-reports.md) ». Les données ne sont pas disponibles pour les emplacements qui ciblent des ID universels. Les destinations [!DNL Google Sheets] ne sont pas prises en charge pour ce type de rapport.
 
   * **[!UICONTROL Household Reach & Frequency]:** Utilisez ce rapport pour afficher les impressions, la portée et la fréquence pour une seule dimension dans les formats d’annonce publicitaire au niveau d’un foyer en fonction de l’adresse IP, plutôt qu’au niveau d’un appareil ou d’un cookie. Utilisez les informations pour optimiser votre mix média, améliorer les performances et identifier les opportunités de portée incrémentielle. Pour plus d’informations, voir « [FAQ sur les rapports personnalisés](/help/dsp/reports/faq-reports.md) ». Les données ne sont pas disponibles pour les emplacements qui ciblent des ID universels.
 
@@ -167,3 +168,4 @@ Vous pouvez créer des rapports personnalisés, modifier des rapports existants 
 >* [Types de rapports de performances dans les vues de gestion de campagnes](/help/dsp/campaign-management/reports/campaign-reports-about.md)
 >* [Colonnes de rapport disponibles](/help/dsp/reports/report-columns.md)
 >* [À propos des destinations de rapport](/help/dsp/reports/report-destinations/report-destination-about.md)
+>* [Utiliser des données de rapport personnalisées dans Google Data Studio](/help/dsp/reports/report-google-data-studio.md)
