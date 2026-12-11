@@ -13,7 +13,7 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '908'
 ht-degree: 0%
@@ -110,7 +110,7 @@ Pour plus d’informations sur le formatage et le hachage des données, consulte
 
 >[!MORELIKETHIS]
 >
->* [Implémenter [!DNL Google Ads] des conversions améliorées pour les prospects](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
->* [Implémenter [!DNL Microsoft Advertising] des conversions hors ligne améliorées](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [Implémenter [!DNL Google Ads] des conversions améliorées pour les prospects](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implémenter [!DNL Microsoft Advertising] des conversions hors ligne améliorées](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [Créer une action de conversion pour une  [!DNL Google Ads] conversion améliorée des prospects](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [Charger les mesures de conversion suivies par Search, Social et Commerce vers [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)

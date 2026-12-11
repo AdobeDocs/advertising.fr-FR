@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '918'
 ht-degree: 0%
@@ -55,7 +55,7 @@ Vous pouvez créer et gérer des types d’annonces pris en charge pour les grou
 
   Vous pouvez contrôler les produits qui s’affichent avec vos annonces d’achats [!DNL Microsoft Advertising] en configurant des groupes de produits distincts pour le groupe d’annonces, à partir de la vue [!UICONTROL Campaigns] > [!UICONTROL Campaigns] > [!UICONTROL Product Groups].
 
-  Pour plus d’informations sur le workflow des annonces de produits/achats, voir « [Implémenter [!DNL Microsoft Advertising] des campagnes d’achats](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md) ».  Pour plus d’informations sur les publicités de produit, consultez la [documentation d’Microsoft Advertising](https://help.ads.microsoft.com/#apex/3/en/51082).
+  Pour plus d’informations sur le workflow des annonces de produits/achats, voir « [Implémenter [!DNL Microsoft Advertising] des campagnes d’achats](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md) ».  Pour plus d’informations sur les publicités de produit, consultez la [documentation d’Microsoft Advertising](https://help.ads.microsoft.com/#apex/3/en/51082).
 
 * Annonces de recherche réactives pour les campagnes [!DNL Google Ads] et [!DNL Microsoft Advertising] sur le réseau de recherche. Le réseau publicitaire assemble dynamiquement des annonces de recherches réactives textuelles à partir d’un ensemble de titres et de descriptions d’annonces, favorisant des combinaisons qui fonctionnent bien ensemble. La publicité comprend jusqu’à trois titres, deux descriptions et une URL personnalisable à partir de l’URL de base et des champs facultatifs path1 et path2 . Vous pouvez éventuellement épingler les titres et descriptions des annonces à des postes spécifiques.
 

@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '274'
 ht-degree: 0%
@@ -61,4 +61,4 @@ Ce modèle remplace les modèles aux niveaux supérieurs et est utilisé uniquem
 >* [À propos des groupes de produits d&#39;achat](product-group-about.md)
 >* [Gérer les groupes de produits d&#39;achat](product-group-manage.md)
 >* [Filtres de produits de campagne d’achats](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/shopping-campaign-product-filters.md)
->* [Implémenter [!DNL Microsoft Advertising] des campagnes d’achat](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [Implémenter [!DNL Microsoft Advertising] des campagnes d’achat](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
