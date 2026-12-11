@@ -13,7 +13,7 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '515'
 ht-degree: 0%
@@ -102,4 +102,4 @@ La prise en charge n’est pas disponible pour les comptes [!DNL Microsoft Adver
 >
 >* [(Nouvelle interface utilisateur) Charger des données de conversion hors ligne pour les conversions améliorées](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
 >* [Charger des données de conversion hors ligne pour les conversions améliorées](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
->* [Implémenter [!DNL Google Ads] des conversions améliorées pour les prospects](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implémenter [!DNL Google Ads] des conversions améliorées pour les prospects](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)

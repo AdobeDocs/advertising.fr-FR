@@ -20,16 +20,16 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '894'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # Options de suivi des conversions pour Search, Social et Commerce
 
 Search, Social et Commerce peuvent utiliser les données de conversion qui sont suivies des manières suivantes :
 
-* **Conversions suivies par Adobe Advertising :** l’annonceur insère une balise de suivi des conversions Adobe Advertising sur chaque page de conversion. La balise envoie les données de conversion à un serveur de suivi. Vous pouvez utiliser l’ancien pixel tiers ou le pixel propriétaire plus récent. Voir « [Comparaison de chaque méthode de suivi des conversions](#conversion-tracking-comparison) ».
+* **Conversions suivies par Adobe Advertising :** l’annonceur insère une balise de suivi des conversions Adobe Advertising sur chaque page de conversion. La balise envoie les données de conversion à un serveur de suivi. Vous pouvez utiliser l’ancien pixel tiers ou le pixel propriétaire plus récent. Voir « [Comparaison de chaque méthode de suivi des conversions](#conversion-tracking-comparison) » et « [Générer et implémenter une balise de suivi des conversions Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md) ».
 
 * **Conversions Adobe Analytics :** l’annonceur utilise le suivi Adobe Analytics pour toutes les conversions. Cette option nécessite une intégration Adobe Advertising-Adobe Analytics. Pour plus d’informations, voir « [Suivi des conversions Adobe Analytics](conversion-tracking-analytics.md) ».
 

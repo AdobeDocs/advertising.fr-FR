@@ -8,7 +8,7 @@ product_v2:
 feature_v2:
   - id: 4a019b9f-6dd0-5c07-a60f-b60f67fd80d0
     internal-label: Search Notifications
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: 7b46bf223330ae551a3e33a643137402a816ccc9
 workflow-type: tm+mt
 source-wordcount: '1760'
 ht-degree: 0%
@@ -53,17 +53,17 @@ Vous pouvez afficher vos notifications, marquer les notifications comme lues ou 
 
 * [!UICONTROL Campaign Management]
 
-  * **[!UICONTROL Bulksheets]** : notifications indiquant qu’une opération [de feuilles d’envoi groupé](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) a été effectuée ou a échoué.<!-- Update link once file for new UI available-->
+  * **[!UICONTROL Bulksheets]** : notifications indiquant qu’une opération [de feuilles d’envoi groupé](/help/search-social-commerce/set-up/bulksheets/about.md) a été effectuée ou a échoué.<!-- Update link once file for new UI available-->
 
   * **[!UICONTROL Manager Account Missing]** : notifications indiquant que Search, Social et Commerce ne disposent pas des informations d’identification d’un compte [gestionnaire de réseau publicitaire](/help/search-social-commerce/set-up/manager-account-manage.md), requises pour la configuration correcte des fonctions critiques.<!-- Moving to Campaign Management > Setup Errors at some point -->
 
-  * **[!UICONTROL UI Actions]** : notifications indiquant que vos tâches effectuées en arrière-plan ont été terminées ou ont échoué. Les types de tâches incluent [les tâches de feuilles d’envoi groupé](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)<!-- Update link once file for new UI available-->, les tâches de modification en bloc dans le tableau de données ou à l’aide de la barre d’outils, les tâches d’affectation d’entité ou d’autres actions dans l’interface utilisateur (telles que la synchronisation avec les réseaux publicitaires, le collage de lignes ou le changement de nom d’entités). Les affectations d’entité incluent l’affectation ou l’annulation de l’affectation d’une [valeur de classification de libellé](/help/search-social-commerce/set-up/label-classifications-manage.md) à une entité, l’affectation d’une campagne à un portfolio et [l’affectation ou l’annulation de l’affectation d’une contrainte d’offre à une entité](/help/search-social-commerce/goals/constraints-manage.md).
+  * **[!UICONTROL UI Actions]** : notifications indiquant que vos tâches effectuées en arrière-plan ont été terminées ou ont échoué. Les types de tâches incluent [les tâches de feuilles d’envoi groupé](/help/search-social-commerce/set-up/bulksheets/about.md)<!-- Update link once file for new UI available-->, les tâches de modification en bloc dans le tableau de données ou à l’aide de la barre d’outils, les tâches d’affectation d’entité ou d’autres actions dans l’interface utilisateur (telles que la synchronisation avec les réseaux publicitaires, le collage de lignes ou le changement de nom d’entités). Les affectations d’entité incluent l’affectation ou l’annulation de l’affectation d’une [valeur de classification de libellé](/help/search-social-commerce/set-up/label-classifications-manage.md) à une entité, l’affectation d’une campagne à un portfolio et [l’affectation ou l’annulation de l’affectation d’une contrainte d’offre à une entité](/help/search-social-commerce/goals/constraints-manage.md).
 
   * [!UICONTROL Data Upload]
 
     * **[!UICONTROL Direct File Upload]** : notifications indiquant qu’un fichier de données de compte a été chargé ou qu’un chargement de données de compte a échoué, via [chargement manuel de données de compte](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md). <!-- Verify description-->
 
-    * **[!UICONTROL File Upload to Cloud Storage]** : notifications indiquant qu’un fichier de données de compte a été chargé ou qu’un chargement de données de compte a échoué, via [chargement de données de compte vers un compartiment  [!DNL Amazon] [!DNL S3]](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md). <!-- Verify description-->
+    * **[!UICONTROL File Upload to Cloud Storage]** : notifications indiquant qu’un fichier de données de compte a été chargé ou qu’un chargement de données de compte a échoué, via [chargement de données de compte vers un compartiment  [!DNL Amazon] [!DNL S3]](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md#data-upload-s3). <!-- Verify description-->
 
   * [!UICONTROL Network Errors]
 
@@ -71,11 +71,11 @@ Vous pouvez afficher vos notifications, marquer les notifications comme lues ou 
 
     * **[!UICONTROL Account Missing]** : notifications indiquant qu’il manque les informations d’identification pour un compte réseau [publicitaire](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md) dans Search, Social et Commerce.
 
-    * **[!UICONTROL Manager Account Auth Error]** : notifications indiquant que Search, Social et Commerce n’ont pas pu être synchronisés avec un compte [gestionnaire de réseau publicitaire](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md) en raison d’informations d’identification non valides ou d’un jeton d’autorisation non valide ou arrivé à expiration.<!-- Update link once file for new UI available-->
+    * **[!UICONTROL Manager Account Auth Error]** : notifications indiquant que Search, Social et Commerce n’ont pas pu être synchronisés avec un compte [gestionnaire de réseau publicitaire](/help/search-social-commerce/set-up/manager-account-manage.md) en raison d’informations d’identification non valides ou d’un jeton d’autorisation non valide ou arrivé à expiration.<!-- Update link once file for new UI available-->
 
 * [!UICONTROL Insights & Reports]
 
-  * **[!UICONTROL Advertising Insights]** : notifications indiquant que [an [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-about.md) est terminé ou a échoué.
+  * **[!UICONTROL Advertising Insights]** : notifications indiquant que [an [!DNL Advertising Insight]](/help/search-social-commerce/reports/insights.md) est terminé ou a échoué.
 
   * **[!UICONTROL Custom Alerts]** : notifications indiquant que [instances d’alerte](/help/search-social-commerce/common-tasks/alerts-manage.md) ont été déclenchées pour un modèle d’alerte.
 
@@ -113,7 +113,7 @@ In Campaign Management:
 
     * **[!UICONTROL Adobe Analytics Tracking Setup Error]**: Notifications that an account-level landing page suffix is incorrect due to missing or incorrect [AMO ID (`s_kwcid` parameter)](/help/integrations/analytics/ids.md).
   
-    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md), which are required for the correct setup of critical functions.
+    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/set-up/manager-account-manage.md), which are required for the correct setup of critical functions.
 
 -->
 

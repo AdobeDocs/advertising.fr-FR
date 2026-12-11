@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '2386'
 ht-degree: 2%
@@ -38,7 +38,7 @@ Vous configurez des groupes de produits au niveau du groupe publicitaire afin de
 
 Lorsque le même produit est inclus dans plusieurs campagnes, le réseau publicitaire commence par utiliser la priorité de campagne pour déterminer la campagne (et l’enchère associée) éligible pour les enchères publicitaires. Lorsque toutes les campagnes ont la même priorité, la campagne ayant la meilleure enchère est éligible.
 
-Pour plus d’informations sur les [!DNL Google] campagnes d’achats et publicités, voir « [Implémenter [!DNL Google Ads] des campagnes d’achats](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md) » et la [documentation sur les publicités Google](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Pour plus d’informations sur les [!DNL Microsoft] campagnes d’achats, voir « [Implémenter [!DNL Microsoft Advertising] des campagnes d’achats](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md) » et la [[!DNL Microsoft Advertising] documentation](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
+Pour plus d’informations sur les [!DNL Google] campagnes d’achats et publicités, voir « [Implémenter [!DNL Google Ads] des campagnes d’achats](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md) » et la [documentation sur les publicités Google](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Pour plus d’informations sur les [!DNL Microsoft] campagnes d’achats, voir « [Implémenter [!DNL Microsoft Advertising] des campagnes d’achats](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md) » et la [[!DNL Microsoft Advertising] documentation](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
 
 >[!NOTE]
 >
@@ -105,13 +105,13 @@ Avant de pouvoir créer des groupes de produits avec des attributs spécifiques,
 
 >[!TIP]
 >
->Pour créer plusieurs composants de compte à la fois, utilisez [les feuilles d&#39;envoi groupé de la campagne](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md).
+>Pour créer plusieurs composants de compte à la fois, utilisez [les feuilles d&#39;envoi groupé de la campagne](/help/search-social-commerce/set-up/bulksheets/about.md).
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
 1. Dans la barre d&#39;outils située au-dessus du tableau de données, cliquez sur **[!UICONTROL Create Product Group]**.
 
-1. Sélectionnez le réseau publicitaire, le compte, la campagne et le groupe publicitaire, puis cliquez sur **[!UICONTROL Continue]**.
+1. Select le réseau publicitaire, le compte, la campagne et le groupe publicitaire, puis cliquez sur **[!UICONTROL Continue]**.
 
 1. Spécifiez les [paramètres du groupe de produits Google Ads](#google-ads-product-group-settings) ou [paramètres du groupe de produits Microsoft Advertising](#microsoft-advertising-product-group-settings).
 
@@ -193,7 +193,7 @@ Vous pouvez supprimer n’importe quel groupe de produits, à l’exception d’
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Sélectionnez la contrainte.
+1. Select la contrainte.
 
 1. Cliquez sur **[!UICONTROL Assign Now]**.
 
@@ -215,9 +215,9 @@ Vous pouvez supprimer n’importe quel groupe de produits, à l’exception d’
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Cochez la case en regard de chaque groupe de produits auquel vous affecterez une valeur d’étiquette.
+1. Cochez la case en regard de chaque groupe de produits auquel vous attribuerez une valeur d’étiquette.
 
-   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Sélectionner plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
+   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Select plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**.
 
@@ -247,9 +247,9 @@ La suppression d’une valeur de classification supprime l’association avec le
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Cochez la case en regard de chaque groupe de produits duquel vous allez supprimer une valeur d’étiquette.
+1. Cochez la case en regard de chaque groupe de produits duquel vous supprimerez une valeur d’étiquette.
 
-   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Sélectionner plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
+   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Select plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**.
 
@@ -351,6 +351,6 @@ Ce modèle remplace les modèles aux niveaux supérieurs et est utilisé uniquem
 
 >[!MORELIKETHIS]
 >
->* [Implémenter [!DNL Google Ads] des campagnes d’achat](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [Implémenter [!DNL Microsoft Advertising] des campagnes d’achat](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [Implémenter [!DNL Google Ads] des campagnes d’achat](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [Implémenter [!DNL Microsoft Advertising] des campagnes d’achat](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [Le [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md)

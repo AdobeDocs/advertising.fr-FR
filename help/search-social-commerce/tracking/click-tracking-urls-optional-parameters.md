@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 6477ff929fe6892d7d0610ca384392873499938f
 workflow-type: tm+mt
 source-wordcount: '1146'
 ht-degree: 0%
@@ -52,7 +52,7 @@ Tous les paramètres suivants doivent être spécifiés sous la forme d’une pa
 
 | Paramètre | Description |
 | ---- | ---- |
-| <code>{custom_code}</code> | Pour insérer des données de la colonne « Paramètre d’URL personnalisé » dans un fichier de feuille d’envoi groupé chargé dans l’URL de suivi. {custom_code} ne peut être utilisé qu&#39;à la fin de la valeur d&#39;une ou plusieurs paires clé-valeur dans l&#39;URL de tracking. Exemples : <code>a={custom_code}</code>; <code>a={ef_campaignid}{custom_code}</code>; <code>a={ef_campaignid}{custom_code}&amp;b={custom_code}</code><br><br><b>Remarque :</b> Pour insérer la valeur personnalisée du fichier de feuille d&#39;envoi groupé dans l&#39;URL de suivi, chargez le fichier de feuille d&#39;envoi groupé à l&#39;aide de l&#39;option « Générer les URL de suivi ». Pour plus d’informations sur l’utilisation des fichiers de feuilles d’envoi groupé, voir « [À propos de la gestion des données de campagne à l’aide de feuilles d’envoi groupé](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) ». |
+| <code>{custom_code}</code> | Pour insérer des données de la colonne « Paramètre d’URL personnalisé » dans un fichier de feuille d’envoi groupé chargé dans l’URL de suivi. {custom_code} ne peut être utilisé qu&#39;à la fin de la valeur d&#39;une ou plusieurs paires clé-valeur dans l&#39;URL de tracking. Exemples : <code>a={custom_code}</code>; <code>a={ef_campaignid}{custom_code}</code>; <code>a={ef_campaignid}{custom_code}&amp;b={custom_code}</code><br><br><b>Remarque :</b> Pour insérer la valeur personnalisée du fichier de feuille d&#39;envoi groupé dans l&#39;URL de suivi, chargez le fichier de feuille d&#39;envoi groupé à l&#39;aide de l&#39;option « Générer les URL de suivi ». Pour plus d’informations sur l’utilisation des fichiers de feuilles d’envoi groupé, voir « [À propos de la gestion des données de campagne à l’aide de feuilles d’envoi groupé](/help/search-social-commerce/set-up/bulksheets/about.md) ». |
 | <code>{ef_uniqueid}</code> | Pour insérer l&#39;identifiant unique créé par Adobe Advertising : Ajouté automatiquement lorsque la méthode de tracking est « Redirection EF ». |
 | <code>{ef_userid}</code> | Pour insérer l’ID utilisateur unique qu’Adobe Advertising attribue à l’annonceur. |
 | <code>{ef_sid}</code> | Pour insérer l’identifiant numérique attribué par Search, Social et Commerce au réseau publicitaire : <i>[!UICONTROL 3]</i> pour [!DNL Google Ads], <i>[!UICONTROL 10]</i> pour [!DNL Microsoft Advertising], <i>[!UICONTROL 45]</i> pour [!DNL Meta], <i>[!UICONTROL 86]</i> pour [!DNL Yahoo DSP], <i>[!UICONTROL 87]</i> pour [!DNL Naver], <i>[!UICONTROL 88]</i> pour [!DNL Baidu], <i>[!UICONTROL 90]</i> pour [!DNL Yandex], <i>[!UICONTROL 94]</i> pour [!DNL LY Ads] (anciennement [!DNL Yahoo! Japan Ads]), <i>[!UICONTROL 105]</i> pour [!DNL Yahoo Native] (obsolète) ou <i>[!UICONTROL 106]</i> pour [!DNL Pinterest] (obsolète). |

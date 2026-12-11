@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '281'
 ht-degree: 0%
 ---
 # Implémenter [!DNL Microsoft Advertising] conversions améliorées pour les conversions hors ligne
@@ -34,7 +34,7 @@ ht-degree: 0%
 
 Dans Search, Social et Commerce, vous pouvez :
 
-* Affichez vos conversions améliorées existantes pour les conversions hors ligne.
+* [Affichez vos conversions améliorées existantes pour les conversions hors ligne](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md) dans [!UICONTROL Goals] > [!UICONTROL Conversions] sur l’onglet [!UICONTROL Other Networks].
 
   Search, Social et Commerce synchronise vos conversions améliorées existantes tous les jours à 5 h dans le fuseau horaire de l’annonceur.
 
@@ -48,7 +48,7 @@ Pour utiliser cette fonctionnalité, procédez comme suit.
 
 1. [Configurez un objectif de conversion amélioré dans [!DNL Microsoft Advertising]](https://help.ads.microsoft.com/#apex/ads/en/60178).
 
-1. Chargez aussi souvent que nécessaire des données propriétaires, y compris des adresses e-mail ou des numéros de téléphone hachés, à attribuer à la conversion pour un compte spécifié. Vous pouvez effectuer cette étape à partir de [Search, Social et Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) ou dans [!DNL Microsoft Advertising].
+1. Chargez aussi souvent que nécessaire des données propriétaires, y compris des adresses e-mail ou des numéros de téléphone hachés, à attribuer à la conversion pour un compte spécifié. Vous pouvez effectuer cette étape à partir de [Search, Social et Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) ou dans [!DNL Microsoft Advertising].
 
    * Dans Search, Social et Commerce, vous pouvez télécharger un modèle au format [!DNL Microsoft Excel], saisir vos données de conversion et enregistrer le fichier localement, puis charger le fichier modifié.
 
@@ -58,4 +58,4 @@ Pour utiliser cette fonctionnalité, procédez comme suit.
 
 >[!MORELIKETHIS]
 >
->* [Charger des données de conversion hors ligne pour les conversions améliorées](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [Charger des données de conversion hors ligne pour les conversions améliorées](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

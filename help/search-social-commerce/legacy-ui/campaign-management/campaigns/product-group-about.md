@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '739'
 ht-degree: 0%
@@ -31,7 +31,7 @@ Vous configurez des groupes de produits au niveau du groupe publicitaire afin de
 
 Lorsque le même produit est inclus dans plusieurs campagnes, le réseau publicitaire commence par utiliser la priorité de campagne pour déterminer la campagne (et l’enchère associée) éligible pour les enchères publicitaires. Lorsque toutes les campagnes ont la même priorité, la campagne ayant la meilleure enchère est éligible.
 
-Pour plus d’informations sur les [!DNL Google] campagnes d’achats et publicités, voir « [Implémenter [!DNL Google Ads] des campagnes d’achats](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md) » et la [documentation sur les publicités Google](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Pour plus d’informations sur les [!DNL Microsoft] campagnes d’achats, voir « [Implémenter [!DNL Microsoft Advertising] des campagnes d’achats](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md) » et la [[!DNL Microsoft Advertising] documentation](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
+Pour plus d’informations sur les [!DNL Google] campagnes d’achats et publicités, voir « [Implémenter [!DNL Google Ads] des campagnes d’achats](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md) » et la [documentation sur les publicités Google](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Pour plus d’informations sur les [!DNL Microsoft] campagnes d’achats, voir « [Implémenter [!DNL Microsoft Advertising] des campagnes d’achats](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md) » et la [[!DNL Microsoft Advertising] documentation](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
 
 >[!NOTE]
 >
@@ -69,6 +69,6 @@ Vous pouvez afficher des données sur les groupes de produits dans [le [!UICONTR
 >
 >* [Gérer les groupes de produits d&#39;achat](product-group-manage.md)
 >* [[!DNL Google Ads] paramètres du groupe de produits](product-group-settings-google.md)
->* [Implémenter [!DNL Google Ads] des campagnes d’achat](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
+>* [Implémenter [!DNL Google Ads] des campagnes d’achat](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
 >* [[!DNL Microsoft Advertising] paramètres du groupe de produits](product-group-settings-microsoft.md)
->* [Implémenter [!DNL Microsoft Advertising] des campagnes d’achat](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [Implémenter [!DNL Microsoft Advertising] des campagnes d’achat](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)

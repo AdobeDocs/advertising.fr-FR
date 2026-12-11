@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ Créez une balise de conversion distincte pour chaque ensemble de mesures dont v
 
 >[!NOTE]
 >
->Chaque mesure de la nouvelle balise de conversion est automatiquement répertoriée dans [!UICONTROL Admin] > [!UICONTROL Conversions], même si elle n’est pas implémentée ou si les pages web sur lesquelles elle se trouve n’ont reçu aucun clic. Ce comportement est différent du comportement des mesures dans les balises créées manuellement ou ailleurs, qui ne sont pas répertoriées dans [!UICONTROL Admin] > [!UICONTROL Conversions] tant que l’une des pages web sur lesquelles elles se trouvent n’a pas reçu un clic. Cependant, dans tous les cas, chaque mesure est initialement exclue des objectifs, rapports et vues du portfolio jusqu’à ce que vous les rendiez explicitement disponibles. Avant d’ajouter les mesures aux objectifs du portfolio, pensez d’abord à les rendre disponibles et à les ajouter aux rapports pour vérifier le moment où ils reçoivent les clics.
+>Chaque mesure de la nouvelle balise de conversion est automatiquement répertoriée dans [!UICONTROL Goals] > [!UICONTROL Conversions], même si elle n’est pas implémentée ou si les pages web sur lesquelles elle se trouve n’ont reçu aucun clic. Ce comportement est différent du comportement des mesures dans les balises créées manuellement ou ailleurs, qui ne sont pas répertoriées dans [!UICONTROL Admin] > [!UICONTROL Conversions] tant que l’une des pages web sur lesquelles elles se trouvent n’a pas reçu un clic. Cependant, dans tous les cas, chaque mesure est initialement exclue des objectifs, rapports et vues du portfolio jusqu’à ce que vous les rendiez explicitement disponibles. Avant d’ajouter les mesures aux objectifs du portfolio, pensez d’abord à les rendre disponibles et à les ajouter aux rapports pour vérifier le moment où ils reçoivent les clics.
 
 ### Paramètres des balises de conversion Adobe Advertising {#conversion-tag-settings}
 
@@ -158,7 +158,7 @@ Les tâches suivantes sont nécessaires pour configurer les balises de suivi des
 
    1. Dans la section Configuration d’événement :
 
-      1. Sélectionnez les valeurs suivantes :
+      1. Select les valeurs suivantes :
 
          **Extension :** `Core`
 

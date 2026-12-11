@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '511'
 ht-degree: 0%
@@ -25,7 +25,7 @@ ht-degree: 0%
 
 Adobe Advertising effectue le suivi des conversions résultant des clics sur les annonces à l’aide des balises de suivi des conversions Adobe Advertising insérées dans les pages web qui s’ouvrent lorsqu’un événement de conversion se produit, comme une page « succès ». Les balises incluent des informations intégrées pour envoyer les données de transaction, avec le cookie Adobe Advertising de l’utilisateur, à un serveur de suivi, à partir duquel la transaction est créditée au clic publicitaire ou à l’impression publicitaire appropriés (conformément aux paramètres d’attribution de conversion de l’annonceur).
 
-Vous pouvez [générer des balises de suivi des conversions](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md) dans Search, Social et Commerce ou utiliser des balises dans Adobe Experience Platform (anciennement appelé Adobe Experience Platform Launch).
+Vous pouvez [générer des balises de suivi des conversions](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md) dans Search, Social et Commerce ou utiliser des balises dans Adobe Experience Platform (anciennement appelé Adobe Experience Platform Launch).
 
 >[!NOTE]
 >
@@ -67,7 +67,7 @@ Le pixel de suivi des conversions permet à Adobe Advertising d’effectuer les 
 >[!MORELIKETHIS]
 >
 >* [Options de suivi des conversions](conversion-tracking-about.md)
->* [Générer et implémenter une balise de conversion Adobe Advertising](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md)
+>* [Générer et implémenter une balise de conversion Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
 >* [Format des balises de suivi de conversion JavaScript version 3](format-conversion-tag-jsv3.md)
 >* [Format des balises de suivi de conversion JavaScript version 2](format-conversion-tag-jsv2.md)
 >* [Format des balises de suivi de conversion d’images](format-conversion-tag-image.md)

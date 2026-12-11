@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
-source-wordcount: '1327'
+source-wordcount: '1307'
 ht-degree: 0%
 ---
 # Organisation de l’interface utilisateur
@@ -119,7 +119,7 @@ La nouvelle interface utilisateur affiche un nouveau menu principal à gauche, q
 
   * **[!UICONTROL Extensions]** Répertoriez et gérez vos extensions d’appel, extensions sitelink et associations entre vos extensions d’annonce publicitaire et les entités de compte.
 
-  * **[!UICONTROL Products]** Ouvre les vues en lecture seule de vos comptes et produits de centre commercial existants. Pour ajouter un compte de centre commercial, utilisez la vue héritée [!UICONTROL Campaigns] > [!UICONTROL Products]. Revenez à l’interface utilisateur héritée en cliquant sur le bouton [[!UICONTROL Switch to Old UI]](/help/search-social-commerce/getting-started/ui-switch.md).
+  * **[!UICONTROL Products]** Afficher les données du produit. Dans l’onglet [!UICONTROL Accounts], [créez et gérez des comptes de centre commercial](/help/search-social-commerce/library/merchant-account-manage.md).
 
 <!--
  What's happening to these?
