@@ -73,5 +73,5 @@ Vous pouvez améliorer davantage l’analyse en utilisant un graphique de pile d
 >* [Principes fondamentaux de [!DNL Analytics Marketing Channels]](mc-overview.md)
 >* [Utilisation des Adobe Advertising ID pour créer [!DNL Marketing Channels] des règles de traitement](mc-ids.md)
 >* [Pourquoi les données de canal peuvent-elles varier entre Adobe Advertising et  [!DNL Marketing Channels]](mc-data-variances.md) ?
->* [Vidéo : utilisation de [!DNL Marketing Channels] pour la création de rapports Adobe Advertising](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html)
+>* [Vidéo : utilisation de [!DNL Marketing Channels] pour la création de rapports Adobe Advertising](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html?lang=fr)
 >* [Aperçu de [!DNL Analytics for Advertising]](/help/integrations/analytics/overview.md)
