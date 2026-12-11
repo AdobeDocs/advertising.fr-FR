@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '177'
+source-wordcount: '179'
 ht-degree: 0%
 ---
 # Modifier les paramètres directement dans une ligne
@@ -30,23 +30,20 @@ ht-degree: 0%
 
 1. Modifiez la valeur :
 
-   * (Options dans une liste) Sélectionnez une nouvelle option dans la liste.
+   * (Options dans une liste) Select une nouvelle option de la liste.
 
    * (Valeurs de forme libre) Modifiez la ou les valeurs, puis cliquez sur **Appliquer**.
 
-
 ## (IU héritée) Modifier les paramètres dans une ligne
+
+Consultez également la section « [Créer et modifier des données de campagne en bloc à l’aide du copier-coller](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md) ».
 
 1. Cliquez à l’intérieur de la cellule pour la rendre active.
 
 1. Modifiez la valeur :
 
-   * (Options dans une liste) Sélectionnez une nouvelle option dans la liste.
+   * (Options dans une liste) Select une nouvelle option de la liste.
 
    * (Dates) Saisissez une nouvelle date ou cliquez sur ![Calendrier](/help/search-social-commerce/assets/calendar.png "Calendrier") pour ouvrir le calendrier et [sélectionnez une nouvelle date](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md).
 
    * (Valeurs à structure libre) Saisissez une nouvelle valeur, puis cliquez sur ![Enregistrer](/help/search-social-commerce/assets/select.png "Enregistrer") ou appuyez sur la touche **Entrée**.
-
-   >[!MORELIKETHIS]
-   >
-   >* [Créer et modifier des données de campagne en bloc à l’aide du copier-coller](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)

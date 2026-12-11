@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fc59d590863f0014c5d0466019f1d7f787b23744
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '381'
 ht-degree: 0%
@@ -33,19 +33,19 @@ Adobe Advertising est la seule plateforme publicitaire indépendante qui regroup
 
 Adobe Advertising DSP (DSP) élève le niveau des stratégies multimédias des annonceurs grâce à des fonctionnalités avancées de segmentation et d’activation des données propriétaires, à un inventaire premium et différencié et à une expérience de gestion cross-canal intuitive. Voici quelques-unes des principales fonctionnalités :
 
-* [**Optimisation**](features/optimization.md) : [!DNL Campaign Home] vous offre des outils avancés, un tri et des informations pour gérer et optimiser vos campagnes plus rapidement que jamais auparavant. En outre, les prévisions et les recommandations de dépenses prédisent les stratégies qui devraient donner de bons résultats, et pas nécessairement celles qui ont les meilleurs résultats en ce moment, afin que vous puissiez optimiser l’utilisation des données.
+* [**Optimisation**](features/optimization.md) : [!DNL Campaign Home] vous donne les outils avancés, le tri et les informations pour gérer et optimiser vos campagnes plus rapidement que jamais auparavant. En outre, les prévisions et les recommandations de dépenses prédisent les stratégies qui devraient donner de bons résultats, et pas nécessairement celles qui ont les meilleurs résultats en ce moment, afin que vous puissiez optimiser l’utilisation des données.
 
-* [**Solutions multi-appareils**](features/cross-device-solutions.md) : l’intégration de DSP à [!DNL LiveRamp] vous permet d’étendre votre audience à tous les appareils connus d’un client, ainsi que d’appliquer des limites de fréquence et de mesurer l’attribution sur ces appareils.
+* [**Solutions sur plusieurs appareils**](features/cross-device-solutions.md) : l’intégration de DSP à [!DNL LiveRamp] vous permet d’étendre votre audience à tous les appareils connus d’un client, ainsi que d’appliquer des limites de fréquence et de mesurer l’attribution sur ces appareils.
 
-* [**Suite de qualité multimédia**](features/brand-safety-media-quality.md) : DSP adopte une approche proactive face aux problèmes susceptibles d’avoir une incidence sur votre marque et vos investissements publicitaires. La suite DSP Media Quality est 100 % transparente et adopte une approche multidimensionnelle pour garantir la protection des investissements des annonceurs. Cela inclut la sécurité de la marque, la visibilité, la protection contre la fraude et la [!DNL Ads.Txt].
+* [**Suite de qualité multimédia**](features/brand-safety-media-quality.md) : DSP adopte une approche proactive face aux problèmes susceptibles d’avoir une incidence sur votre marque et vos investissements publicitaires. La suite DSP Media Quality est 100 % transparente et adopte une approche multidimensionnelle pour garantir la protection des investissements des annonceurs. Cela inclut la sécurité de la marque, la visibilité, la protection contre la fraude et [!DNL Ads.Txt].
 
 * **[Intégrations à Adobe Analytics, Adobe Customer Journey Analytics, Adobe Audience Manager, Adobe Target et Adobe Experience Platform](/help/integrations/home.md)** : les intégrations à vos produits Adobe existants vous permettent d’optimiser vos données propriétaires et de placer la publicité au même niveau que les autres informations commerciales.
 
-* [**Expérience de télévision connectée de Premiere avec [!DNL Roku]**](/help/dsp/inventory/roku-inventory.md) : [!DNL Roku] et DSP disposent d’un partenariat unique qui vous permet d’activer vos données propriétaires et tierces dans l’inventaire des [!DNL Roku] afin d’atteindre efficacement les audiences sur grand écran, à grande échelle. En exploitant la seule plateforme capable de se synchroniser avec les identifiants [!DNL Roku], les spécialistes marketing peuvent tirer parti du ciblage 1:1 déterministe avec précision, ainsi qu’accéder à l’inventaire [!DNL Roku] et aux informations de mesure uniques.
+* [**Expérience de télévision connectée Premiere avec [!DNL Roku]**](/help/dsp/inventory/roku-inventory.md) : [!DNL Roku] et DSP ont un partenariat unique qui vous permet d’activer vos données propriétaires et tierces dans l’inventaire [!DNL Roku] pour atteindre efficacement les audiences sur le grand écran, à grande échelle. En utilisant la seule plateforme offrant la possibilité de se synchroniser avec [!DNL Roku] identifiants, les professionnels du marketing peuvent tirer parti d’un ciblage 1:1 déterministe avec précision, ainsi qu’accéder à l’inventaire [!DNL Roku] et à des informations de mesure uniques.
 
-* [**Fonctionnalités assistées par l’IA**](/help/dsp/introduction/features/ai-agents.md) : DSP fournit des agents assistés par l’IA, y compris un assistant d’IA unifié pour vous aider à créer des audiences réutilisables, à générer des rapports, à résoudre les problèmes de performances et à trouver des instructions d’utilisation du produit et des bonnes pratiques.
+* [**Fonctionnalités assistées par l’IA**](/help/dsp/ai-assistant/ai-assistant-about.md) : DSP fournit des agents assistés par l’IA, y compris un assistant d’IA unifié pour vous aider à créer des audiences réutilisables, à générer des rapports, à résoudre les problèmes de performances et à trouver des instructions d’utilisation du produit et des bonnes pratiques.
 
 >[!MORELIKETHIS]
 >
->* [Vidéo : présentation d’Advertising DSP](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/dsp/intro.html?lang=fr)
->* [Vidéo : structure du compte DSP et interface utilisateur](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/dsp/ui.html?lang=fr)
+>* [Vidéo : Présentation d’Advertising DSP](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/dsp/intro.html)
+>* [Vidéo : structure du compte DSP et interface utilisateur](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/dsp/ui.html)

@@ -18,34 +18,34 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '179'
 ht-degree: 0%
 ---
 # Obtenir de l’aide
 
-Vous pouvez envoyer une requête assistée par IA dans tous les [!DNL DSP] et (annonceurs avec Advertising Creative) [!DNL Creative] la documentation ou ouvrir un guide d’utilisation complet pour [!DNL DSP]. Si la documentation ne répond pas à vos questions, contactez-nous.
+Vous pouvez envoyer une requête assistée par IA pour l’ensemble de la documentation [!DNL DSP] et (les annonceurs avec Advertising Creative) [!DNL Creative] ou ouvrir un guide d’utilisation complet pour [!DNL DSP]. Si la documentation ne répond pas à vos questions, contactez-nous.
 
 ## Recherche d&#39;informations à l&#39;aide d&#39;une interface de chat assistée par IA
 
-Voir « [Rechercher de la documentation sur les produits à l’aide d’une interface de conversation assistée par l’IA](/help/dsp/agent-chat.md) ».
+Consultez « [Rechercher de la documentation sur le produit à l’aide d’une interface de conversation assistée par l’IA](/help/dsp/ai-assistant/documentation-search.md) ».
 
 ## Ouvrir un guide d’utilisation complet
 
-Pour ouvrir un guide d’utilisation complet expliquant comment utiliser toutes les fonctionnalités, cliquez sur **[!UICONTROL Help]** dans le menu principal.
+Pour ouvrir un guide d&#39;utilisation complet expliquant comment utiliser toutes les fonctionnalités, cliquez sur **[!UICONTROL Help]** dans le menu principal.
 
 <!--
 ## Ask the Adobe Advertising community
 
-Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community?profile.language=fr).
+Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community).
 -->
 
-## [!DNL Adobe] de contact
+## Contact [!DNL Adobe]
 
 En cas de problèmes liés au produit ou au compte, procédez comme suit :
 
-* (Annonceurs avec des contrats de libre-service) Ouvrez un ticket pour votre organisation à l’adresse [&#128279;](https://experienceleague.adobe.com/home?lang=fr&support-tab=home#support).
+* (Annonceurs avec des contrats de libre-service) Ouvrez un ticket pour votre organisation à l’adresse [https://experienceleague.adobe.com/home#support](https://experienceleague.adobe.com/home?support-tab=home#support).
 
   Pour le produit, sélectionnez « [!UICONTROL Advertising - DSP] ».
 
