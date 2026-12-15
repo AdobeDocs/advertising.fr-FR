@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
+source-git-commit: e8b0ea68e69738457b4cd7b7384209ff92216736
 workflow-type: tm+mt
-source-wordcount: '334'
+source-wordcount: '762'
 ht-degree: 0%
 ---
 # Implémenter [!DNL Google Ads] campagnes de performances maximales
@@ -52,3 +52,27 @@ Vous pouvez configurer des campagnes de performances maximales individuellement 
 1. Cliquez sur **[!UICONTROL Review and Save]**, vérifiez les paramètres, puis cliquez sur **[!UICONTROL Create]**.
 
 1. (Facultatif) Ajoutez la campagne à un portfolio hybride à des fins d’optimisation.
+
+## Bonnes pratiques
+
+* Organisez chaque groupe de ressources autour d’un thème commun, tel qu’une catégorie de produits ou un type de service. Vous pouvez combiner des ressources du même groupe pour créer une annonce publicitaire. Veillez donc à ce qu’elles fonctionnent ensemble. Fournissez une variété de ressources textuelles, d’images et vidéo de haute qualité pour prendre en charge davantage de formats publicitaires et d’inventaires. Consultez l’aide de [!DNL Google Ads] « [Fonctionnement des groupes de ressources](https://support.google.com/google-ads/answer/10724748?hl=en) ».
+
+* Exécutez de nouvelles campagnes pendant au moins six semaines pour donner à [!DNL Google Ads] le temps au machine learning de collecter des données et d’optimiser les performances avant d’évaluer les résultats. Évitez les modifications fréquentes des budgets, des stratégies d’enchères ou du statut de la campagne au cours de cette période d’apprentissage initiale. Consultez l’aide de [!DNL Google Ads] « [Conseils d’optimisation pour la campagne Performance Max pour tous les types d’entreprise](https://support.google.com/google-ads/answer/11385582?hl=en) ».
+
+## Interaction avec les campagnes de recherche
+
+Les campagnes Performance Max complètent les campagnes de recherche basées sur des mots-clés. [!DNL Google Ads] détermine l’annonce éligible diffusée lorsque plusieurs campagnes du même compte peuvent correspondre à une recherche :
+
+* Un mot-clé de correspondance exacte éligible identique au terme de recherche a la priorité sur les campagnes Performance Max. Il ne s’agit pas d’une préférence générale pour les mots-clés de recherche de chaque type de correspondance.
+
+* L’expression identique et les mots-clés à correspondance large ainsi que les thèmes de recherche de performances maximales ont le niveau de priorité suivant. Pour les candidats qui ne sont pas identiques au terme de recherche, [!DNL Google Ads] prend en compte la pertinence. Lorsque les candidats ont une priorité égale, l’annonce publicitaire ayant le rang d’annonce le plus élevé est prioritaire.
+
+* Pour les recherches éligibles à la fois à la correspondance de termes de recherche [!DNL AI Max] et au maximum de performances, [!DNL Google Ads] utilise le classement de l’annonce pour sélectionner l’annonce publicitaire diffusée.
+
+Ces préférences dépendent de l’éligibilité. Les restrictions budgétaires, le ciblage, le faible volume de recherche, les annonces ou les pages de destination désapprouvées peuvent empêcher la diffusion d’une campagne de recherche. Les préférences ne s’appliquent pas non plus aux formats d’annonces publicitaires.
+
+Pour plus d’informations et connaître les exceptions, consultez l’aide de [!DNL Google Ads] « [À propos de la hiérarchisation des groupes publicitaires et des groupes de ressources dans un compte Google Ads](https://support.google.com/google-ads/answer/2756257?hl=en) » et « [Questions fréquentes sur AI Max pour les campagnes de recherche](https://support.google.com/google-ads/answer/15913066?hl=en) ».
+
+## Performances maximales pour les objectifs de voyage dans [!DNL Google Ads]
+
+[!DNL Google Ads] offre également performance max pour les objectifs de voyage afin d’aider les hôtels à gérer les réservations sur ses canaux publicitaires. Ces campagnes utilisent des groupes de ressources spécifiques à la propriété et peuvent suggérer des images, des titres, des descriptions et des URL à partir des données d’hôtel. Vous pouvez créer des listes de propriétés dans [!DNL Google Ads] ou lier un compte [!DNL Hotel Center] existant et utiliser des rapports spécifiques à la propriété pour évaluer les performances de chaque hôtel. Configurez des campagnes d’objectif de voyage directement dans [!DNL Google Ads]. Pour la configuration et la création de rapports spécifiques à une propriété, consultez l’aide de [!DNL Google Ads] « [À propos de la performance max pour les objectifs de voyage](https://support.google.com/google-ads/answer/12200336?hl=en) » et « [À propos de l’intégration des objectifs de voyage](https://support.google.com/google-ads/answer/12415140?hl=en) ».
