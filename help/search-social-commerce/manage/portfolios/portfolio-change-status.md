@@ -10,7 +10,7 @@ feature_v2:
     internal-label: Search Portfolios
   - id: ae57d55f-b168-5358-b114-c3974b1b3d77
     internal-label: Search Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 0%
@@ -43,7 +43,7 @@ Toutes les modifications apportées au statut du portefeuille sont consignées d
 
    * Pour optimiser (lancer) un portfolio actif :
 
-     1. Sélectionnez **[!UICONTROL Optimized]**.
+     1. Select **[!UICONTROL Optimized]**.
 
      1. Dans le message de confirmation, cliquez sur **[!UICONTROL Update]**.
 
@@ -52,7 +52,7 @@ Toutes les modifications apportées au statut du portefeuille sont consignées d
      >[!NOTE]
      >
      >* Vous ne pouvez modifier le statut en optimisé que si le portfolio est déjà actif et contient au moins une campagne active avec au moins une annonce publicitaire active et un mot-clé/emplacement.
-     >* Avant de passer au statut optimisé, vous devez implémenter des balises de suivi des conversions dans les pages web de l’annonceur. En outre, la bonne pratique consiste à effectuer une analyse de référence.
+     >* Avant de passer au statut optimisé, vous devez implémenter des balises de suivi des conversions dans les pages web de l’annonceur. En outre, la bonne pratique consiste à [effectuer une analyse de référence](portfolio-establish-baseline.md).
      >* Lorsque vous lancez un nouveau portefeuille, veillez à ce que la date de début soit aujourd’hui ou plus tard.
      >* Évitez de modifier le portefeuille au cours de la première semaine suivant l’optimisation, même si les performances sont volatiles.
      >* Une fois que Search, Social et Commerce commencent à optimiser un portfolio, laissez-le gérer tous les budgets futurs de la campagne et (le cas échéant) le changement d’enchères (le cas échéant). Search, Social et Commerce remplaceront toutes les modifications que vous apportez depuis le réseau publicitaire.
@@ -74,7 +74,7 @@ Vous ne pouvez supprimer que les portefeuilles inactifs. Si le portfolio est opt
 
    * Pour supprimer un ou plusieurs portefeuilles inactifs :
 
-     1. Cochez la case en regard de chaque portfolio inactif à supprimer.
+     1. Cochez la case en regard de chaque portfolio inactif que vous souhaitez supprimer.
 
      1. Dans la barre d’outils des actions en bloc, cliquez sur ![Supprimer](/help/search-social-commerce/assets/delete-new.png "Supprimer").
 

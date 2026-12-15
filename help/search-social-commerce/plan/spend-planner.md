@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '1020'
 ht-degree: 0%
@@ -41,7 +41,7 @@ Les rapports de recommandation de dépenses incluent les données suivantes :
 
 * Deux graphiques en anneau indiquant les dépenses et les revenus prévus ou la répartition des clics par portefeuille pour 1\) les objectifs de dépenses actuels et 2\) les objectifs de dépenses proposés.
 
-* Graphique à barres pour chacun des portefeuilles, affichant les dépenses quotidiennes recommandées (coût) et la distribution des revenus prévue ou la distribution des clics lorsque vous maintenez l’objectif actuel de dépenses quotidiennes totales sur tous les portefeuilles sélectionnés, ou pour un objectif de dépenses totales proposées. Vous pouvez éventuellement appliquer les cibles de dépenses recommandées aux portefeuilles sélectionnés, ce qui affecte les enchères dans le prochain cycle d’exécution des offres.
+* Graphique à barres pour chacun des portefeuilles, affichant les dépenses quotidiennes recommandées (coût) et la distribution des revenus prévue ou la distribution des clics lorsque vous maintenez l’objectif actuel de dépenses quotidiennes totales sur tous les portefeuilles sélectionnés, ou pour un objectif de dépenses totales proposées. Vous pouvez éventuellement appliquer les cibles de dépenses recommandées aux portefeuilles sélectionnés, ce qui affecte les enchères dans le [cycle d&#39;exécution d&#39;enchères suivant](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md).
 
 ## Actions disponibles
 
@@ -59,13 +59,13 @@ Les rapports de recommandation de dépenses incluent les données suivantes :
 
    1. Cliquez sur **[!UICONTROL Select Objective]**.
 
-   1. Sélectionnez l’objectif du portefeuille.
+   1. Select de l’objectif du portefeuille.
 
-   1. Sélectionnez la devise.
+   1. Select la devise.
 
-   1. (Facultatif) Sélectionnez une stratégie de dépenses de portefeuille pour filtrer davantage la liste des portefeuilles.
+   1. (Facultatif) Select une stratégie de dépenses de portefeuille pour filtrer davantage la liste des portefeuilles.
 
-   1. Cochez la case en regard de chaque portfolio à inclure.
+   1. Select la case à cocher en regard de chaque portfolio à inclure.
 
       Seuls les portfolios optimisés et actifs avec les paramètres sélectionnés sont répertoriés.
 
@@ -87,13 +87,13 @@ Les rapports de recommandation de dépenses incluent les données suivantes :
 
 1. Affichez les données à l&#39;aide des budgets combinés actuels pour les portefeuilles sélectionnés :
 
-   1. Sélectionnez l’objectif du portefeuille.
+   1. Select de l’objectif du portefeuille.
 
-   1. Sélectionnez la devise.
+   1. Select la devise.
 
-   1. (Facultatif) Sélectionnez une stratégie de dépenses de portefeuille pour filtrer davantage la liste des portefeuilles.
+   1. (Facultatif) Select une stratégie de dépenses de portefeuille pour filtrer davantage la liste des portefeuilles.
 
-   1. Cochez la case en regard de chaque portfolio à inclure. Pour sélectionner tous les portefeuilles, cochez la case en regard de [!UICONTROL Portfolios].
+   1. Select la case à cocher en regard de chaque portfolio à inclure. Pour sélectionner tous les portefeuilles, cochez la case en regard de [!UICONTROL Portfolios].
 
       Seuls les portfolios optimisés et actifs avec les paramètres sélectionnés sont répertoriés.
 

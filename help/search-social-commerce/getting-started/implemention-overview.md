@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
@@ -95,7 +95,7 @@ Voici le workflow général d’implémentation et d’utilisation de Search, So
       >
       >Les services Search, Social et Commerce effectuent toujours le suivi et génèrent des rapports sur les données des campagnes qui ne sont pas affectées aux portfolios, mais ils ne les optimisent pas.
 
-   1. Une fois qu’il y a suffisamment de données disponibles pour créer une ligne de base, l’équipe peut [modifier le statut du portefeuille en optimisé](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md), ce qui permet à Search, Social et Commerce d’optimiser les enchères, les budgets et/ou les cibles des stratégies d’enchères pour le portefeuille, en fonction du type de portefeuille et des stratégies d’enchères de la campagne.
+   1. Une fois qu&#39;il y a suffisamment de données disponibles pour [établir une ligne de base](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md), l&#39;équipe peut [modifier le statut du portefeuille en optimisé](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — ce qui permet à Search, Social et Commerce d&#39;optimiser les enchères, les budgets et/ou les cibles des stratégies d&#39;enchères pour le portefeuille, en fonction du type de portefeuille et des stratégies d&#39;enchères de la campagne.
 
    Voir « [À propos des portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md) » pour la prise en charge de l’optimisation et les statuts de portfolio.
 

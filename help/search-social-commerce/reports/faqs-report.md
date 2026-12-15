@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # Questions fréquentes sur les rapports personnalisés
@@ -75,7 +75,7 @@ Lorsque la ligne inclut des données pour les campagnes de recherche activées p
 +++En raison des changements saisonniers ou du marché, mes rapports présentent des données atypiques. Cela affecte-t-il les enchères une fois que les conditions changent ?
 La fonctionnalité d’optimisation crée quotidiennement ses modèles de chiffre d’affaires pour chaque unité de soumission afin de s’assurer qu’elle identifie les tendances et qu’elle y répond immédiatement. Les modèles incorporent également des données historiques à long terme pour aider à prédire la performance saisonnière. Le paramètre de la [demi-vie du modèle de chiffre d’affaires](/help/search-social-commerce/glossary.md#q-r) du portefeuille détermine également la pondération des données de chiffre d’affaires récentes. La bonne pratique consiste à réduire la demi-vie pendant une période de performances atypiques, mais à l’augmenter après ajustement du modèle de chiffre d’affaires. Si vous avez des questions sur la nécessité d’ajuster la demi-vie, contactez l’équipe chargée de votre compte Adobe.
 
-Si vous ne souhaitez pas que les données de la période affectent les enchères futures, vous pouvez choisir d&#39;exclure ces dates du modèle. Contactez l’équipe chargée de votre compte Adobe pour exclure les dates.
+Si vous ne souhaitez pas que les données de la période affectent les enchères futures, vous pouvez [exclure ces dates des modèles](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates).
 +++
 
 +++Puis-je créer un rapport sur une mesure de propriété de compte spécifique, telle que [!UICONTROL Device] ou [!UICONTROL Objective Name] ?

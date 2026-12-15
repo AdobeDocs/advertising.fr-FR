@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2401'
+source-wordcount: '2392'
 ht-degree: 0%
 ---
 # Gestion des campagnes
@@ -110,7 +110,7 @@ Vous pouvez modifier les paramètres de campagnes individuelles. Vous pouvez ég
 
    * Placez le curseur sur le nom de l’entité et cliquez sur **[!UICONTROL ...]>[!UICONTROL Edit]**.
 
-   * Cochez la case en regard de la campagne. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL Edit]**.
+   * Select la case à cocher en regard de la campagne. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL Edit]**.
 
 1. Modifiez les [publicités Baidu](/help/search-social-commerce/manage/campaigns/campaign-settings-baidu.md), [publicités ChatGPT](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), [publicités Google](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md), [publicités LY](/help/search-social-commerce/manage/campaigns/campaign-settings-ly.md), <!-- [Meta Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-meta.md), --> Paramètres de la campagne [Microsoft Advertising](/help/search-social-commerce/manage/campaigns/campaign-settings-microsoft.md) ou [Yandex](/help/search-social-commerce/manage/campaigns/campaign-settings-yandex.md).
 
@@ -166,11 +166,11 @@ L’optimisation ne s’applique pas à tous les types de campagne et réseaux p
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Cochez la case en regard de chaque campagne à affecter à un seul portefeuille.
+1. Cochez la case en regard de chaque campagne à affecter à un seul portfolio.
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **+[!UICONTROL Assign]** > **[!UICONTROL Existing Portfolio]** .
 
-1. Sélectionnez le portefeuille.
+1. Select du portfolio.
 
 1. Cliquez sur **[!UICONTROL Assign Now]**.
 
@@ -178,7 +178,7 @@ L’optimisation ne s’applique pas à tous les types de campagne et réseaux p
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Cochez la case en regard de chaque campagne pour laquelle vous souhaitez créer le nouveau portefeuille.
+1. Cochez la case en regard de chaque campagne pour laquelle vous souhaitez créer le nouveau portfolio.
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **+[!UICONTROL Assign]** > **[!UICONTROL New Portfolio]**.
 
@@ -196,11 +196,11 @@ Lorsque vous supprimez une campagne d’un portefeuille, Search, Social et Comme
 
 L’action est consignée dans l’historique des modifications du portefeuille.
 
-Pour plus d’informations sur l’optimisation, consultez le Guide d’optimisation , disponible dans Search, Social et Commerce.
+Pour plus d’informations sur l’optimisation, voir « [À propos des portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md) ».
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]>[!UICONTROL Portfolios]**.
 
-1. Cochez la case en regard du portefeuille.
+1. Select la case à cocher en regard du portfolio.
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL Edit]**.
 
@@ -234,7 +234,7 @@ Vous pouvez affecter une seule contrainte à une ou plusieurs campagnes.
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Sélectionnez la contrainte.
+1. Select la contrainte.
 
 1. Cliquez sur **[!UICONTROL Assign Now]**.
 
@@ -242,13 +242,13 @@ Vous pouvez affecter une seule contrainte à une ou plusieurs campagnes.
 
 1. Dans **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**, sélectionnez la vue du composant de compte.
 
-1. Cochez la case en regard de chaque ligne pertinente.
+1. Select la case à cocher en regard de chaque ligne pertinente.
 
-   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Sélectionner plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
+   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Select plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
 
 1. Dans la barre d&#39;outils située au-dessus du tableau de données, cliquez sur **[!UICONTROL More]**, puis sur **[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Sélectionnez la contrainte applicable.
+1. Select la contrainte applicable.
 
 1. (Facultatif) Saisissez des détails supplémentaires :
 
@@ -278,7 +278,7 @@ Vous pouvez affecter une seule contrainte à une ou plusieurs campagnes.
 
 1. Cochez la case en regard de chaque composant duquel vous souhaitez supprimer la contrainte.
 
-   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Sélectionner plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
+   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Select plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
 
 1. Dans la barre d&#39;outils située au-dessus du tableau de données, cliquez sur **[!UICONTROL More]**, puis sur **[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**.
 
@@ -298,7 +298,7 @@ Vous pouvez affecter une seule contrainte de cible à une ou plusieurs campagnes
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **+[!UICONTROL Assign]** > **[!UICONTROL Target Constraint]**.
 
-1. Sélectionnez la contrainte.
+1. Select la contrainte.
 
 1. Cliquez sur **[!UICONTROL Assign Now]**.
 
@@ -322,9 +322,9 @@ Vous pouvez affecter une seule contrainte de cible à une ou plusieurs campagnes
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Cochez la case en regard de chaque campagne à laquelle vous affecterez une valeur de libellé.
+1. Cochez la case en regard de chaque campagne à laquelle vous attribuerez une valeur de libellé.
 
-   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Sélectionner plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
+   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Select plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**.
 
@@ -354,9 +354,9 @@ La suppression d’une valeur de classification supprime l’association avec le
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Cochez la case en regard de chaque campagne à partir de laquelle vous allez supprimer une valeur de libellé.
+1. Select la case à cocher en regard de chaque campagne à partir de laquelle vous supprimerez une valeur de libellé.
 
-   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Sélectionner plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
+   Pour obtenir des conseils sur la sélection de plusieurs lignes, voir « [Select plusieurs lignes](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md) ».
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**.
 
@@ -444,7 +444,7 @@ Vous pouvez également [synchroniser les données de toutes les campagnes dans u
 
 1. Dans le menu principal, cliquez sur **[!UICONTROL Manage]** > **[!UICONTROL Campaigns]**.
 
-1. Cochez la case en regard du nom de chaque campagne à synchroniser.
+1. Select la case à cocher en regard du nom de chaque campagne à synchroniser.
 
 1. Dans la barre d’outils des actions en bloc, cliquez sur **[!UICONTROL ... More Actions]** > **[!UICONTROL Sync]**.
 

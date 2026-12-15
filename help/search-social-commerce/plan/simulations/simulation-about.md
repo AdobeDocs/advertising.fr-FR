@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '1241'
+source-wordcount: '1245'
 ht-degree: 0%
 ---
 # À propos des simulations
@@ -136,7 +136,7 @@ Le tableau de données affiche la progression de chaque simulation, le [!UICONTR
 
 Surveillez les rapports de simulation dans les situations suivantes :
 
-* Avant de lancer un portfolio, estimez les performances attendues avec les paramètres de portfolio correspondants ; utilisez au moins deux semaines de données. Si les résultats de la simulation indiquent des performances inférieures à celles que vous attendiez sur la base des données historiques pour les campagnes incluses, recherchez et résolvez les problèmes avant de lancer le portfolio.
+* Avant de lancer un portfolio, [établissez une ligne de base de performances](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md) pour estimer les performances attendues avec les paramètres de portfolio correspondants ; utilisez au moins deux semaines de données. Si les résultats de la simulation indiquent des performances inférieures à celles que vous attendiez sur la base des données historiques pour les campagnes incluses, recherchez et résolvez les problèmes avant de lancer le portfolio.
 
 * Après tout changement majeur apporté à un portefeuille, tel que l’ajout d’une campagne ou la modification de l’objectif. Si vous apportez des modifications à la date de début de modélisation du portefeuille, au poids d’une mesure de conversion ou à la valeur de clic d’un objectif, attendez après 17 h 00 PST le lendemain pour exécuter la simulation, lorsque des modèles de coûts et de revenus mis à jour sont disponibles.
 
