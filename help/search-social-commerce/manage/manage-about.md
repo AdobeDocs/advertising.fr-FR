@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '789'
 ht-degree: 0%
 ---
 # À propos de la gestion des campagnes et des portfolios
@@ -61,6 +61,8 @@ Pour activer l’optimisation du portfolio, [créez un portfolio](/help/search-s
 
 Pour la séquence de configuration détaillée, voir « [Configurer des comptes et des campagnes de réseau publicitaire](/help/search-social-commerce/getting-started/campaign-implementation-overview.md) ».
 
+Pour la configuration et le lancement du portefeuille, consultez « [Présentation du lancement et de la gestion des portefeuilles](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md) ».
+
 ## Surveiller les performances des campagnes et des portefeuilles {#monitor-performance}
 
 L’équipe du compte, l’agence ou l’annonceur est chargé de surveiller les performances et d’effectuer des ajustements, conformément aux termes du contrat de service. Régulièrement :
@@ -76,6 +78,8 @@ L’équipe du compte, l’agence ou l’annonceur est chargé de surveiller les
 * Le cas échéant, utilisez des [simulations](/help/search-social-commerce/plan/simulations/simulation-about.md) pour évaluer les effets prévus de différents niveaux de dépenses.
 
 * Examinez les différences entre vos conversions signalées et les données source. Consultez les conseils relatifs aux données de conversion [!DNL Google Ads] et [!DNL Microsoft Advertising] dans les liens connexes.
+
+Pour obtenir des conseils de surveillance et d&#39;ajustement spécifiques au portefeuille, consultez « [Surveillance et gestion des performances du portefeuille](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md) ».
 
 ## Ajuster des campagnes et des portfolios
 

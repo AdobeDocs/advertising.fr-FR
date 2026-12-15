@@ -26,14 +26,14 @@ topic_v2:
     internal-label: Insights
   - id: ebef6e6f-6552-40b6-b842-0c5256698a4e
     internal-label: Predictive modeling
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '776'
+source-wordcount: '771'
 ht-degree: 0%
 ---
 # À propos d’Adobe Advertising Search, Social et Commerce
 
-[!DNL Adobe] est le leader du marché et de la technologie dans les solutions d’expérience client. Adobe Advertising simplifie la diffusion cross-canal des campagnes publicitaires pour la gestion des campagnes de marque et de performances sur n’importe quel écran et dans n’importe quel format. Adobe Advertising se compose de trois sous-solutions : Advertising Search, Social et Commerce pour les canaux de recherche, d’achat, de réseau social, d’audience et de performance maximale ; Advertising DSP (Demand Side Platform) pour les canaux d’affichage ; et Advertising Creative pour la création d’expériences utilisateur final pour vos publicités.
+[!DNL Adobe] est le leader du marché et de la technologie dans les solutions d&#39;expérience client. Adobe Advertising simplifie la diffusion cross-canal des campagnes publicitaires pour la gestion des campagnes de marque et de performances sur n’importe quel écran et dans n’importe quel format. Adobe Advertising se compose de trois sous-solutions : Advertising Search, Social et Commerce pour les canaux de recherche, d’achat, de réseau social, d’audience et de performance maximale ; Advertising DSP (Demand Side Platform) pour les canaux d’affichage ; et Advertising Creative pour la création d’expériences utilisateur final pour vos publicités.
 
 Dans le cadre d’Adobe Advertising, Advertising Search, Social et Commerce associe une gestion publicitaire de portefeuille haut de gamme à des prévisions de campagne intelligentes et à une diffusion publicitaire ciblée pour une publicité optimisée pour les données.
 
@@ -45,19 +45,19 @@ Plusieurs types d’optimisation sont disponibles, ce qui permet à Search, Soci
 
 En fonction de votre rôle, vous pouvez être en mesure d’afficher des simulations de performances de portefeuille, qui utilisent la modélisation prédictive pour identifier votre point de dépense optimal, ainsi que des rapports détaillés sur la précision des prévisions. Tous les utilisateurs peuvent utiliser l’outil de recommandation de dépenses pour identifier la répartition budgétaire optimale entre les portefeuilles.
 
-Pour plus d’informations, consultez le chapitre Portefeuilles dans le Guide d’optimisation, disponible dans Search, Social et Commerce.
+Pour plus d’informations, voir « [À propos des portfolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md) » et « [Présentation du lancement et de la gestion des portfolios](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md) ».
 
 ## Interface de gestion publicitaire
 
 Search, Social et Commerce offre une gestion de campagne, une optimisation, un suivi et des rapports complets sur vos réseaux publicitaires. Dans les vues de gestion des publicités, vous pouvez :
 
-* **Gestion de campagne :** synchronisez vos comptes publicitaires avec les réseaux publicitaires pris en charge, puis configurez et gérez manuellement de nombreux types de campagne, à l’aide de feuilles d’envoi groupé et automatiquement à l’aide de flux de données d’inventaire.
+* **Gestion de campagnes :** synchronisez vos comptes publicitaires avec les réseaux publicitaires pris en charge, puis configurez et gérez de nombreux types de campagnes manuellement, à l’aide de feuilles d’envoi groupé et automatiquement à l’aide de flux de données d’inventaire.
 
-* **Optimisation :** regroupez vos campagnes et publicités dans différents types de portfolios à des fins d’optimisation. Utilisez des simulations de portefeuille pour prédire l&#39;incidence des changements apportés à la stratégie de dépenses et à d&#39;autres paramètres du portefeuille.
+* **Optimisation :** regroupez vos campagnes et vos ensembles publicitaires dans différents types de portefeuilles à des fins d’optimisation. Utilisez des simulations de portefeuille pour prédire l&#39;incidence des changements apportés à la stratégie de dépenses et à d&#39;autres paramètres du portefeuille.
 
-* **Suivi des campagnes :** configurez l’accès aux autres campagnes publicitaires pour lesquelles vous souhaitez uniquement effectuer le suivi et le rapport. Cela peut inclure le chargement de données et de mesures de campagne.
+* **Suivi de campagne :** configurez l’accès aux autres campagnes publicitaires pour lesquelles vous souhaitez uniquement effectuer le suivi et le rapport. Cela peut inclure le chargement de données et de mesures de campagne.
 
-* **Reporting :** surveillez et analysez les performances de vos portfolios et de toutes les autres campagnes dont vous effectuez le suivi au moyen de vues de données de performances et de rapports détaillés et personnalisables. Vous pouvez inclure des mesures de conversion provenant d’Adobe Analytics, de [!DNL Google Ads], de [!DNL Google Analytics] et de vos autres flux d’entreprise propriétaires dans les vues de données et les rapports.
+* **Reporting :** surveillez et analysez les performances de vos portefeuilles et de toutes les autres campagnes dont vous effectuez le suivi au moyen de vues de données de performances et de rapports détaillés et personnalisables. Vous pouvez inclure des mesures de conversion provenant d’Adobe Analytics, de [!DNL Google Ads], de [!DNL Google Analytics] et de vos autres flux d’entreprise propriétaires dans les vues de données et les rapports.
 
   * Configurez les différentes vues de données de performance pour une visibilité optimale sur les données de performance qui vous intéressent.
 
@@ -69,9 +69,9 @@ Consultez « [Inventaire pris en charge](/help/search-social-commerce/introducti
 
 ## Intégration aux solutions et services Adobe CX Enterprise
 
-Les intégrations natives à Adobe Analytics et Adobe Audience Manager vous permettent de connecter vos données et segments d’audience pour le ciblage publicitaire, la création [!DNL Google Ads] d’audiences, l’optimisation et le reporting/analytics.
+Les intégrations natives à Adobe Analytics et Adobe Audience Manager vous permettent de connecter vos données et segments d&#39;audience pour le ciblage publicitaire, la création d&#39;audiences [!DNL Google Ads], l&#39;optimisation et le reporting/analytics.
 
-Pour plus d’informations sur les intégrations à ces produits et à d’autres produits Adobe, voir « [&#x200B; Intégration aux solutions et services Adobe CX Enterprise &#x200B;](/help/search-social-commerce/introduction/integrations.md). »
+Pour plus d’informations sur les intégrations à ces produits et à d’autres produits Adobe, voir « [Intégration aux solutions et services Adobe CX Enterprise](/help/search-social-commerce/introduction/integrations.md) ».
 
 ## Suivi des conversions
 

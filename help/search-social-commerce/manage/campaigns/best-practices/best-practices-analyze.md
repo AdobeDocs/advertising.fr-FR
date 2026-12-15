@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '255'
+source-wordcount: '240'
 ht-degree: 0%
 ---
 # Analyse des rapports pour affiner les mots-clés et les paramètres de la campagne
@@ -31,7 +31,7 @@ Les rapports avancés peuvent vous aider à prendre des décisions stratégiques
 
 * Soyez prudent lorsque vous excluez des sites web de vos campagnes, car les changements de contenu et de marché peuvent rapidement modifier la valeur du trafic d’un site.
 
-Pour plus d&#39;informations sur l&#39;ajustement des mots-clés et des paramètres de campagne, reportez-vous à « Ajustement des stratégies de portefeuille » dans la section Portfolios du guide d&#39;optimisation, disponible dans Search, Social et Commerce.<!-- verify convention for referencing Optimization Guide here -->
+Pour plus d’informations sur l’ajustement des mots-clés et des paramètres de campagne, voir « [Surveillance et gestion des performances du portfolio](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities) ».
 
 >[!TIP]
 >

@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '650'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # Configurer des comptes et des campagnes de réseau publicitaire
@@ -49,7 +49,7 @@ Cette liste de contrôle fournit les détails du compte et de la campagne pour l
 
    * **Chargement de données :** [Créez les détails du compte et chargez les données de campagne et de performance](/help/search-social-commerce/manage/accounts/data-upload-accounts/data-upload-account-manage.md). Ces comptes ne se synchronisent pas avec le réseau publicitaire et ne prennent pas en charge l’optimisation du portfolio.
 
-   * **[!DNL Naver]suivi uniquement :** suivez le workflow du compte de suivi uniquement [&#128279;](/help/search-social-commerce/manage/accounts/template-account-manage.md). Utilisez des feuilles d’envoi groupé pour générer des URL de tracking et les appliquer dans l’éditeur du réseau publicitaire ; le compte ne se synchronise pas et ne prend pas en charge l’optimisation du portfolio.
+   * **[!DNL Naver]suivi uniquement :** suivez le workflow du compte de suivi uniquement [](/help/search-social-commerce/manage/accounts/template-account-manage.md). Utilisez des feuilles d’envoi groupé pour générer des URL de tracking et les appliquer dans l’éditeur du réseau publicitaire ; le compte ne se synchronise pas et ne prend pas en charge l’optimisation du portfolio.
 
 1. **Examinez ou créez une structure de campagne.**
 
@@ -61,7 +61,7 @@ Cette liste de contrôle fournit les détails du compte et de la campagne pour l
 
 1. **Configurer et valider le suivi avant le lancement.**
 
-   Sélectionnez la [méthode de suivi des conversions](/help/search-social-commerce/tracking/conversion-tracking-about.md) qui correspond à votre implémentation. Si nécessaire, [générez et appliquez des URL de suivi des clics](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) et [générez des balises de suivi des conversions](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md).
+   Select la [méthode de suivi des conversions](/help/search-social-commerce/tracking/conversion-tracking-about.md) qui correspond à votre implémentation. Si nécessaire, [générez et appliquez des URL de suivi des clics](/help/search-social-commerce/tracking/click-tracking-ways-to-generate.md) et [générez des balises de suivi des conversions](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md).
 
    Configurez les [intégrations](/help/integrations/home.md) ou [flux de conversion](/help/search-social-commerce/tracking/tracking-about.md) requis et vérifiez que les conversions peuvent être attribuées comme prévu. Pour les campagnes de tracking uniquement, appliquez les URL de tracking générées dans l’éditeur du réseau publicitaire.
 
@@ -81,7 +81,7 @@ Cette liste de contrôle fournit les détails du compte et de la campagne pour l
 
    Vérifiez que les données relatives au coût, aux clics et à la conversion sont disponibles pour chaque campagne. Comparez les données de conversion avec la source appropriée, y compris [!DNL Google Ads] et [!DNL Microsoft Advertising] le cas échéant. Utilisez des périodes et des paramètres d’attribution cohérents lors de la comparaison des rapports.
 
-   Pour un nouveau portfolio, [activez-le](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) pour collecter et modéliser les données. Validez les données et les paramètres du portfolio avant d’activer l’optimisation.
+   Pour un nouveau portfolio, [activez-le](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) pour collecter et modéliser les données. Validez les données et les paramètres du portfolio avant d’activer l’optimisation. Voir « [Établir une référence pour les performances du portefeuille](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md) ».
 
 1. **(Facultatif) Optimisation du portfolio Launch.**
 
