@@ -17,9 +17,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f89723691b6140a47782006518a8d49f1598ca09
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '1202'
+source-wordcount: '1182'
 ht-degree: 0%
 ---
 # Recommandations basées sur les performances pour les publicités standard
@@ -36,7 +36,7 @@ Recommendations vous aide à choisir le contenu publicitaire à modifier. Ils ne
 
 ## Disponibilité {#availability}
 
-La fonctionnalité **[!UICONTROL Recommendations]** doit être activée pour votre compte. La colonne **[!UICONTROL Recommendations]** est disponible dans les vues Carte et Tableau de **[!UICONTROL Experiences]** pour les utilisateurs ayant accès à la fonctionnalité, que **[!UICONTROL Metrics]** soit activé ou non.
+Contactez l’équipe chargée de votre compte Adobe pour vous inscrire à la fonctionnalité **[!UICONTROL Recommendations]**.
 
 La génération d’annonces basée sur des recommandations est disponible pour les créatifs d’affichage HTML5 flexibles. Pour une expérience de ciblage d’arborescence de décision, le lot sélectionné doit contenir au moins un élément créatif flexible. Pour une expérience sans ciblage d’arbre de décision, le contenu créatif sélectionné doit être flexible.
 
