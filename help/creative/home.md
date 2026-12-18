@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 44bb4cdb1d132bbc25e39f8b63efea3a507dff40
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '2126'
+source-wordcount: '2188'
 ht-degree: 0%
 ---
 # Nouveautés de [!DNL Creative] 2.0
@@ -35,6 +35,7 @@ Les fonctionnalités suivantes sont nouvelles ou ont été récemment modifiées
 
 | Date | Fonctionnalité | Description | Pour Plus D’Informations |
 | ---- | ------- | ----------- | -------------------- |
+| 19 Novembre 2026 | Recommandations basées sur les performances pour les publicités standard | (Fonctionnalité Beta) Examinez les suggestions basées sur les performances pour les annonces standard de la colonne [!UICONTROL Recommendations] dans [!UICONTROL Experiences]. Téléchargez les recommandations ou utilisez [!UICONTROL Ad Variations Generator] pour créer des variantes de contenus publicitaires HTML5 flexibles éligibles, puis enregistrez et affectez les nouvelles annonces à l’expérience.<br><br>Pour utiliser cette fonctionnalité, contactez l’équipe chargée de votre compte Adobe. | Voir « [Recommandations basées sur les performances pour les publicités standard](/help/creative/experiences/experience-performance-based-recommendations.md) ». |
 | 6 Novembre 2026 | Nouvelle interface utilisateur [!DNL Creative Library] | Vous pouvez désormais importer des balises d’annonces publicitaires pour un ou plusieurs contenus publicitaires hébergés sur des serveurs d’annonces tiers à l’aide d’une feuille de trafic. L’interface utilisateur héritée prend toujours en charge la saisie d’une balise d’annonce publicitaire pour un créatif tiers unique. | Voir « [À propos de vos bibliothèques de contenu créatif](/help/creative/creative-libraries/creative-libraries-about.md) » et « [Ajouter des contenus créatifs standard à une bibliothèque de contenu créatif](/help/creative/creative-libraries/creative-add-standard.md) ». |
 | 4 Novembre 2026 | [!DNL Creative Studio] | (N’est plus en version bêta) Utilisez l’IA pour générer des modèles d’annonces publicitaires à partir d’une image d’annonce publicitaire statique existante ou d’une invite de texte. | Voir « [Gérer les modèles d’annonce publicitaire dans [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-manage-templates.md) ». |
 | 28 Octobre 2026 | Éditeur d’arborescence de décision piloté par l’IA | (Fonction Beta) Vous pouvez désormais créer et modifier des expériences avec le ciblage d’arborescence de décision à l’aide d’un éditeur piloté par l’IA. Décrivez la structure de ciblage ou les modifications que vous souhaitez apporter dans une conversation en langage naturel, et passez en revue l’arborescence de décision qui en résulte. Vous pouvez également modifier directement la zone de travail pour gérer les nœuds cibles, attribuer des lots de contenu créatif et configurer l’optimisation de la création, la planification et le suivi des URL. L’éditeur piloté par l’IA s’ouvre par défaut ; l’éditeur manuel reste disponible. | Voir « [La disposition de l’arborescence de décision](/help/creative/experiences/experience-decision-tree.md) », « [Créer une expérience avec le ciblage](/help/creative/experiences/experience-create-targeting.md) » et « [Modifier une expérience avec le ciblage](/help/creative/experiences/experience-edit-targeting.md) ». |
